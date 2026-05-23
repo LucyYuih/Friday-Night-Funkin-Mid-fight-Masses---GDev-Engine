@@ -1,0 +1,42 @@
+{
+    "stage_name": "DateStage",
+    "zoom": 0.7,
+    "positions": {
+        "boyfriend": [
+            400,
+            55
+        ],
+        "girlfriend": [
+            400,
+            130
+        ],
+        "opponent": [
+            -570,
+            55
+        ]
+    },
+    "sprites": [
+        {
+            "tag": "spotlight2",
+            "image": "spotlight2",
+            "x": -1400.0,
+            "y": -440.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "animated": false
+        },
+        {
+            "tag": "Hstageback2",
+            "image": "Hstageback2",
+            "x": -1400.0,
+            "y": -440.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "animated": false
+        }
+    ]
+}

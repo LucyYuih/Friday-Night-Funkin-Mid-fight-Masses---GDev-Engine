@@ -1,0 +1,1480 @@
+{
+    "animations": [
+        {
+            "offsets": [
+                0,
+                0
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "idle",
+            "indices": [],
+            "name": "BF idle dance",
+            "frames": [
+                {
+                    "file": "idle_0000.png"
+                },
+                {
+                    "file": "idle_0001.png"
+                },
+                {
+                    "file": "idle_0002.png"
+                },
+                {
+                    "file": "idle_0002.png"
+                },
+                {
+                    "file": "idle_0003.png"
+                },
+                {
+                    "file": "idle_0003.png"
+                },
+                {
+                    "file": "idle_0004.png"
+                },
+                {
+                    "file": "idle_0005.png"
+                },
+                {
+                    "file": "idle_0006.png"
+                },
+                {
+                    "file": "idle_0006.png"
+                },
+                {
+                    "file": "idle_0006.png"
+                },
+                {
+                    "file": "idle_0006.png"
+                },
+                {
+                    "file": "idle_0006.png"
+                },
+                {
+                    "file": "idle_0006.png"
+                }
+            ]
+        },
+        {
+            "offsets": [
+                9,
+                1
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singLEFT",
+            "indices": [],
+            "name": "BF NOTE LEFT0",
+            "frames": [
+                {
+                    "file": "singLEFT_0000.png"
+                },
+                {
+                    "file": "singLEFT_0001.png"
+                },
+                {
+                    "file": "singLEFT_0002.png"
+                },
+                {
+                    "file": "singLEFT_0003.png"
+                },
+                {
+                    "file": "singLEFT_0003.png"
+                },
+                {
+                    "file": "singLEFT_0003.png"
+                },
+                {
+                    "file": "singLEFT_0003.png"
+                },
+                {
+                    "file": "singLEFT_0003.png"
+                },
+                {
+                    "file": "singLEFT_0003.png"
+                },
+                {
+                    "file": "singLEFT_0003.png"
+                },
+                {
+                    "file": "singLEFT_0003.png"
+                },
+                {
+                    "file": "singLEFT_0003.png"
+                },
+                {
+                    "file": "singLEFT_0003.png"
+                },
+                {
+                    "file": "singLEFT_0003.png"
+                },
+                {
+                    "file": "singLEFT_0003.png"
+                }
+            ]
+        },
+        {
+            "offsets": [
+                -22,
+                -43
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singDOWN",
+            "indices": [],
+            "name": "BF NOTE DOWN0",
+            "frames": [
+                {
+                    "file": "singDOWN_0000.png"
+                },
+                {
+                    "file": "singDOWN_0001.png"
+                },
+                {
+                    "file": "singDOWN_0002.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                }
+            ]
+        },
+        {
+            "offsets": [
+                -41,
+                32
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singUP",
+            "indices": [],
+            "name": "BF NOTE UP0",
+            "frames": [
+                {
+                    "file": "singUP_0000.png"
+                },
+                {
+                    "file": "singUP_0001.png"
+                },
+                {
+                    "file": "singUP_0002.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                }
+            ]
+        },
+        {
+            "offsets": [
+                -47,
+                1
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singRIGHT",
+            "indices": [],
+            "name": "BF NOTE RIGHT0",
+            "frames": [
+                {
+                    "file": "singRIGHT_0000.png"
+                },
+                {
+                    "file": "singRIGHT_0001.png"
+                },
+                {
+                    "file": "singRIGHT_0002.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                }
+            ]
+        },
+        {
+            "offsets": [
+                -2,
+                29
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singLEFTmiss",
+            "indices": [],
+            "name": "BF NOTE LEFT MISS",
+            "frames": [
+                {
+                    "file": "singLEFTmiss_0000.png"
+                },
+                {
+                    "file": "singLEFTmiss_0001.png"
+                },
+                {
+                    "file": "singLEFTmiss_0001.png"
+                },
+                {
+                    "file": "singLEFTmiss_0002.png"
+                },
+                {
+                    "file": "singLEFTmiss_0002.png"
+                },
+                {
+                    "file": "singLEFTmiss_0002.png"
+                },
+                {
+                    "file": "singLEFTmiss_0002.png"
+                },
+                {
+                    "file": "singLEFTmiss_0002.png"
+                },
+                {
+                    "file": "singLEFTmiss_0002.png"
+                },
+                {
+                    "file": "singLEFTmiss_0002.png"
+                },
+                {
+                    "file": "singLEFTmiss_0002.png"
+                },
+                {
+                    "file": "singLEFTmiss_0002.png"
+                },
+                {
+                    "file": "singLEFTmiss_0002.png"
+                },
+                {
+                    "file": "singLEFTmiss_0002.png"
+                },
+                {
+                    "file": "singLEFTmiss_0002.png"
+                },
+                {
+                    "file": "singLEFTmiss_0002.png"
+                },
+                {
+                    "file": "singLEFTmiss_0002.png"
+                },
+                {
+                    "file": "singLEFTmiss_0002.png"
+                },
+                {
+                    "file": "singLEFTmiss_0002.png"
+                },
+                {
+                    "file": "singLEFTmiss_0002.png"
+                },
+                {
+                    "file": "singLEFTmiss_0002.png"
+                },
+                {
+                    "file": "singLEFTmiss_0002.png"
+                },
+                {
+                    "file": "singLEFTmiss_0002.png"
+                },
+                {
+                    "file": "singLEFTmiss_0002.png"
+                },
+                {
+                    "file": "singLEFTmiss_0002.png"
+                },
+                {
+                    "file": "singLEFTmiss_0002.png"
+                },
+                {
+                    "file": "singLEFTmiss_0002.png"
+                },
+                {
+                    "file": "singLEFTmiss_0002.png"
+                },
+                {
+                    "file": "singLEFTmiss_0002.png"
+                },
+                {
+                    "file": "singLEFTmiss_0002.png"
+                },
+                {
+                    "file": "singLEFTmiss_0002.png"
+                },
+                {
+                    "file": "singLEFTmiss_0002.png"
+                },
+                {
+                    "file": "singLEFTmiss_0002.png"
+                },
+                {
+                    "file": "singLEFTmiss_0002.png"
+                }
+            ]
+        },
+        {
+            "offsets": [
+                -26,
+                -14
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singDOWNmiss",
+            "indices": [],
+            "name": "BF NOTE DOWN MISS",
+            "frames": [
+                {
+                    "file": "singDOWNmiss_0000.png"
+                },
+                {
+                    "file": "singDOWNmiss_0001.png"
+                },
+                {
+                    "file": "singDOWNmiss_0001.png"
+                },
+                {
+                    "file": "singDOWNmiss_0002.png"
+                },
+                {
+                    "file": "singDOWNmiss_0002.png"
+                },
+                {
+                    "file": "singDOWNmiss_0002.png"
+                },
+                {
+                    "file": "singDOWNmiss_0002.png"
+                },
+                {
+                    "file": "singDOWNmiss_0002.png"
+                },
+                {
+                    "file": "singDOWNmiss_0002.png"
+                },
+                {
+                    "file": "singDOWNmiss_0002.png"
+                },
+                {
+                    "file": "singDOWNmiss_0002.png"
+                },
+                {
+                    "file": "singDOWNmiss_0002.png"
+                },
+                {
+                    "file": "singDOWNmiss_0002.png"
+                },
+                {
+                    "file": "singDOWNmiss_0002.png"
+                },
+                {
+                    "file": "singDOWNmiss_0002.png"
+                },
+                {
+                    "file": "singDOWNmiss_0002.png"
+                },
+                {
+                    "file": "singDOWNmiss_0002.png"
+                },
+                {
+                    "file": "singDOWNmiss_0002.png"
+                },
+                {
+                    "file": "singDOWNmiss_0002.png"
+                },
+                {
+                    "file": "singDOWNmiss_0002.png"
+                },
+                {
+                    "file": "singDOWNmiss_0002.png"
+                },
+                {
+                    "file": "singDOWNmiss_0002.png"
+                },
+                {
+                    "file": "singDOWNmiss_0002.png"
+                },
+                {
+                    "file": "singDOWNmiss_0002.png"
+                },
+                {
+                    "file": "singDOWNmiss_0002.png"
+                },
+                {
+                    "file": "singDOWNmiss_0002.png"
+                },
+                {
+                    "file": "singDOWNmiss_0002.png"
+                },
+                {
+                    "file": "singDOWNmiss_0002.png"
+                },
+                {
+                    "file": "singDOWNmiss_0002.png"
+                }
+            ]
+        },
+        {
+            "offsets": [
+                -40,
+                25
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singUPmiss",
+            "indices": [],
+            "name": "BF NOTE UP MISS",
+            "frames": [
+                {
+                    "file": "singUPmiss_0000.png"
+                },
+                {
+                    "file": "singUPmiss_0001.png"
+                },
+                {
+                    "file": "singUPmiss_0001.png"
+                },
+                {
+                    "file": "singUPmiss_0002.png"
+                },
+                {
+                    "file": "singUPmiss_0002.png"
+                },
+                {
+                    "file": "singUPmiss_0002.png"
+                },
+                {
+                    "file": "singUPmiss_0002.png"
+                },
+                {
+                    "file": "singUPmiss_0002.png"
+                },
+                {
+                    "file": "singUPmiss_0002.png"
+                },
+                {
+                    "file": "singUPmiss_0002.png"
+                },
+                {
+                    "file": "singUPmiss_0002.png"
+                },
+                {
+                    "file": "singUPmiss_0002.png"
+                },
+                {
+                    "file": "singUPmiss_0002.png"
+                },
+                {
+                    "file": "singUPmiss_0002.png"
+                },
+                {
+                    "file": "singUPmiss_0002.png"
+                },
+                {
+                    "file": "singUPmiss_0002.png"
+                },
+                {
+                    "file": "singUPmiss_0002.png"
+                },
+                {
+                    "file": "singUPmiss_0002.png"
+                },
+                {
+                    "file": "singUPmiss_0002.png"
+                },
+                {
+                    "file": "singUPmiss_0002.png"
+                },
+                {
+                    "file": "singUPmiss_0002.png"
+                },
+                {
+                    "file": "singUPmiss_0002.png"
+                },
+                {
+                    "file": "singUPmiss_0002.png"
+                },
+                {
+                    "file": "singUPmiss_0002.png"
+                }
+            ]
+        },
+        {
+            "offsets": [
+                -35,
+                31
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singRIGHTmiss",
+            "indices": [],
+            "name": "BF NOTE RIGHT MISS",
+            "frames": [
+                {
+                    "file": "singRIGHTmiss_0000.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0001.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                },
+                {
+                    "file": "singRIGHTmiss_0002.png"
+                }
+            ]
+        },
+        {
+            "offsets": [
+                2,
+                6
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "hey",
+            "indices": [],
+            "name": "BF HEY",
+            "frames": [
+                {
+                    "file": "hey_0000.png"
+                },
+                {
+                    "file": "hey_0000.png"
+                },
+                {
+                    "file": "hey_0001.png"
+                },
+                {
+                    "file": "hey_0002.png"
+                },
+                {
+                    "file": "hey_0003.png"
+                },
+                {
+                    "file": "hey_0003.png"
+                },
+                {
+                    "file": "hey_0003.png"
+                },
+                {
+                    "file": "hey_0003.png"
+                },
+                {
+                    "file": "hey_0003.png"
+                },
+                {
+                    "file": "hey_0003.png"
+                },
+                {
+                    "file": "hey_0003.png"
+                },
+                {
+                    "file": "hey_0003.png"
+                },
+                {
+                    "file": "hey_0003.png"
+                },
+                {
+                    "file": "hey_0003.png"
+                },
+                {
+                    "file": "hey_0003.png"
+                },
+                {
+                    "file": "hey_0003.png"
+                },
+                {
+                    "file": "hey_0003.png"
+                },
+                {
+                    "file": "hey_0003.png"
+                },
+                {
+                    "file": "hey_0003.png"
+                },
+                {
+                    "file": "hey_0003.png"
+                },
+                {
+                    "file": "hey_0003.png"
+                },
+                {
+                    "file": "hey_0003.png"
+                },
+                {
+                    "file": "hey_0003.png"
+                },
+                {
+                    "file": "hey_0003.png"
+                },
+                {
+                    "file": "hey_0003.png"
+                },
+                {
+                    "file": "hey_0003.png"
+                }
+            ]
+        },
+        {
+            "offsets": [
+                0,
+                -1
+            ],
+            "loop": true,
+            "fps": 24,
+            "anim": "scared",
+            "indices": [],
+            "name": "BF idle shaking",
+            "frames": [
+                {
+                    "file": "scared_0000.png"
+                },
+                {
+                    "file": "scared_0000.png"
+                },
+                {
+                    "file": "scared_0001.png"
+                },
+                {
+                    "file": "scared_0002.png"
+                }
+            ]
+        },
+        {
+            "offsets": [
+                30,
+                12
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "firstDeath",
+            "indices": [],
+            "name": "BF dies",
+            "frames": [
+                {
+                    "file": "firstDeath_0000.png"
+                },
+                {
+                    "file": "firstDeath_0001.png"
+                },
+                {
+                    "file": "firstDeath_0002.png"
+                },
+                {
+                    "file": "firstDeath_0003.png"
+                },
+                {
+                    "file": "firstDeath_0004.png"
+                },
+                {
+                    "file": "firstDeath_0005.png"
+                },
+                {
+                    "file": "firstDeath_0006.png"
+                },
+                {
+                    "file": "firstDeath_0006.png"
+                },
+                {
+                    "file": "firstDeath_0006.png"
+                },
+                {
+                    "file": "firstDeath_0007.png"
+                },
+                {
+                    "file": "firstDeath_0007.png"
+                },
+                {
+                    "file": "firstDeath_0008.png"
+                },
+                {
+                    "file": "firstDeath_0009.png"
+                },
+                {
+                    "file": "firstDeath_0009.png"
+                },
+                {
+                    "file": "firstDeath_0010.png"
+                },
+                {
+                    "file": "firstDeath_0010.png"
+                },
+                {
+                    "file": "firstDeath_0011.png"
+                },
+                {
+                    "file": "firstDeath_0011.png"
+                },
+                {
+                    "file": "firstDeath_0012.png"
+                },
+                {
+                    "file": "firstDeath_0013.png"
+                },
+                {
+                    "file": "firstDeath_0013.png"
+                },
+                {
+                    "file": "firstDeath_0014.png"
+                },
+                {
+                    "file": "firstDeath_0015.png"
+                },
+                {
+                    "file": "firstDeath_0015.png"
+                },
+                {
+                    "file": "firstDeath_0016.png"
+                },
+                {
+                    "file": "firstDeath_0017.png"
+                },
+                {
+                    "file": "firstDeath_0017.png"
+                },
+                {
+                    "file": "firstDeath_0018.png"
+                },
+                {
+                    "file": "firstDeath_0019.png"
+                },
+                {
+                    "file": "firstDeath_0018.png"
+                },
+                {
+                    "file": "firstDeath_0018.png"
+                },
+                {
+                    "file": "firstDeath_0018.png"
+                },
+                {
+                    "file": "firstDeath_0018.png"
+                },
+                {
+                    "file": "firstDeath_0018.png"
+                },
+                {
+                    "file": "firstDeath_0018.png"
+                },
+                {
+                    "file": "firstDeath_0018.png"
+                },
+                {
+                    "file": "firstDeath_0018.png"
+                },
+                {
+                    "file": "firstDeath_0018.png"
+                },
+                {
+                    "file": "firstDeath_0018.png"
+                },
+                {
+                    "file": "firstDeath_0018.png"
+                },
+                {
+                    "file": "firstDeath_0020.png"
+                },
+                {
+                    "file": "firstDeath_0020.png"
+                },
+                {
+                    "file": "firstDeath_0020.png"
+                },
+                {
+                    "file": "firstDeath_0020.png"
+                },
+                {
+                    "file": "firstDeath_0020.png"
+                },
+                {
+                    "file": "firstDeath_0020.png"
+                },
+                {
+                    "file": "firstDeath_0021.png"
+                },
+                {
+                    "file": "firstDeath_0021.png"
+                },
+                {
+                    "file": "firstDeath_0021.png"
+                },
+                {
+                    "file": "firstDeath_0021.png"
+                },
+                {
+                    "file": "firstDeath_0021.png"
+                },
+                {
+                    "file": "firstDeath_0021.png"
+                },
+                {
+                    "file": "firstDeath_0022.png"
+                },
+                {
+                    "file": "firstDeath_0022.png"
+                },
+                {
+                    "file": "firstDeath_0022.png"
+                },
+                {
+                    "file": "firstDeath_0022.png"
+                },
+                {
+                    "file": "firstDeath_0022.png"
+                },
+                {
+                    "file": "firstDeath_0022.png"
+                }
+            ]
+        },
+        {
+            "offsets": [
+                22,
+                11
+            ],
+            "loop": true,
+            "fps": 24,
+            "anim": "deathLoop",
+            "indices": [],
+            "name": "BF Dead Loop",
+            "frames": [
+                {
+                    "file": "deathLoop_0000.png"
+                },
+                {
+                    "file": "deathLoop_0001.png"
+                },
+                {
+                    "file": "deathLoop_0002.png"
+                },
+                {
+                    "file": "deathLoop_0003.png"
+                },
+                {
+                    "file": "deathLoop_0004.png"
+                },
+                {
+                    "file": "deathLoop_0005.png"
+                },
+                {
+                    "file": "deathLoop_0006.png"
+                },
+                {
+                    "file": "deathLoop_0007.png"
+                },
+                {
+                    "file": "deathLoop_0007.png"
+                },
+                {
+                    "file": "deathLoop_0007.png"
+                },
+                {
+                    "file": "deathLoop_0007.png"
+                },
+                {
+                    "file": "deathLoop_0007.png"
+                },
+                {
+                    "file": "deathLoop_0007.png"
+                },
+                {
+                    "file": "deathLoop_0007.png"
+                },
+                {
+                    "file": "deathLoop_0007.png"
+                },
+                {
+                    "file": "deathLoop_0007.png"
+                },
+                {
+                    "file": "deathLoop_0007.png"
+                },
+                {
+                    "file": "deathLoop_0008.png"
+                },
+                {
+                    "file": "deathLoop_0009.png"
+                },
+                {
+                    "file": "deathLoop_0010.png"
+                },
+                {
+                    "file": "deathLoop_0011.png"
+                },
+                {
+                    "file": "deathLoop_0012.png"
+                },
+                {
+                    "file": "deathLoop_0013.png"
+                },
+                {
+                    "file": "deathLoop_0006.png"
+                },
+                {
+                    "file": "deathLoop_0007.png"
+                },
+                {
+                    "file": "deathLoop_0007.png"
+                },
+                {
+                    "file": "deathLoop_0007.png"
+                },
+                {
+                    "file": "deathLoop_0007.png"
+                },
+                {
+                    "file": "deathLoop_0007.png"
+                },
+                {
+                    "file": "deathLoop_0007.png"
+                },
+                {
+                    "file": "deathLoop_0007.png"
+                },
+                {
+                    "file": "deathLoop_0007.png"
+                },
+                {
+                    "file": "deathLoop_0007.png"
+                },
+                {
+                    "file": "deathLoop_0007.png"
+                }
+            ]
+        },
+        {
+            "offsets": [
+                8,
+                70
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "deathConfirm",
+            "indices": [],
+            "name": "BF Dead confirm",
+            "frames": [
+                {
+                    "file": "deathConfirm_0000.png"
+                },
+                {
+                    "file": "deathConfirm_0001.png"
+                },
+                {
+                    "file": "deathConfirm_0002.png"
+                },
+                {
+                    "file": "deathConfirm_0003.png"
+                },
+                {
+                    "file": "deathConfirm_0004.png"
+                },
+                {
+                    "file": "deathConfirm_0005.png"
+                },
+                {
+                    "file": "deathConfirm_0005.png"
+                },
+                {
+                    "file": "deathConfirm_0006.png"
+                },
+                {
+                    "file": "deathConfirm_0006.png"
+                },
+                {
+                    "file": "deathConfirm_0006.png"
+                },
+                {
+                    "file": "deathConfirm_0006.png"
+                },
+                {
+                    "file": "deathConfirm_0006.png"
+                },
+                {
+                    "file": "deathConfirm_0006.png"
+                },
+                {
+                    "file": "deathConfirm_0000.png"
+                },
+                {
+                    "file": "deathConfirm_0000.png"
+                },
+                {
+                    "file": "deathConfirm_0000.png"
+                },
+                {
+                    "file": "deathConfirm_0006.png"
+                },
+                {
+                    "file": "deathConfirm_0007.png"
+                },
+                {
+                    "file": "deathConfirm_0007.png"
+                },
+                {
+                    "file": "deathConfirm_0000.png"
+                },
+                {
+                    "file": "deathConfirm_0000.png"
+                },
+                {
+                    "file": "deathConfirm_0000.png"
+                },
+                {
+                    "file": "deathConfirm_0000.png"
+                },
+                {
+                    "file": "deathConfirm_0000.png"
+                },
+                {
+                    "file": "deathConfirm_0000.png"
+                },
+                {
+                    "file": "deathConfirm_0000.png"
+                },
+                {
+                    "file": "deathConfirm_0000.png"
+                },
+                {
+                    "file": "deathConfirm_0000.png"
+                },
+                {
+                    "file": "deathConfirm_0000.png"
+                },
+                {
+                    "file": "deathConfirm_0000.png"
+                },
+                {
+                    "file": "deathConfirm_0000.png"
+                },
+                {
+                    "file": "deathConfirm_0000.png"
+                },
+                {
+                    "file": "deathConfirm_0000.png"
+                },
+                {
+                    "file": "deathConfirm_0000.png"
+                }
+            ]
+        }
+    ],
+    "no_antialiasing": false,
+    "image": "characters/little_ruv",
+    "position": [
+        0,
+        350
+    ],
+    "healthicon": "little-ruv",
+    "flip_x": true,
+    "healthbar_colors": [
+        160,
+        160,
+        200
+    ],
+    "camera_position": [
+        0,
+        0
+    ],
+    "sing_duration": 4,
+    "scale": 1
+}

@@ -1,0 +1,42 @@
+{
+    "stage_name": "tutorial",
+    "zoom": 0.9,
+    "positions": {
+        "boyfriend": [
+            770,
+            100
+        ],
+        "girlfriend": [
+            400,
+            130
+        ],
+        "opponent": [
+            500,
+            100
+        ]
+    },
+    "sprites": [
+        {
+            "tag": "tustageback",
+            "image": "tustageback",
+            "x": -600.0,
+            "y": -300.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.9,
+            "scrollY": 0.9,
+            "animated": false
+        },
+        {
+            "tag": "tustagefront",
+            "image": "tustagefront",
+            "x": -650.0,
+            "y": 600.0,
+            "scaleX": 1.1,
+            "scaleY": 1.1,
+            "scrollX": 0.9,
+            "scrollY": 0.9,
+            "animated": false
+        }
+    ]
+}

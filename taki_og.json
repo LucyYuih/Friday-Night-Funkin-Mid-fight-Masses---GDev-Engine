@@ -1,0 +1,160 @@
+{
+    "animations": [
+        {
+            "loop": false,
+            "offsets": [
+                0,
+                0
+            ],
+            "fps": 24,
+            "anim": "idle",
+            "indices": [],
+            "name": "monster idle",
+            "frames": [
+                {
+                    "file": "idle_0000.png"
+                },
+                {
+                    "file": "idle_0000.png"
+                },
+                {
+                    "file": "idle_0001.png"
+                },
+                {
+                    "file": "idle_0001.png"
+                },
+                {
+                    "file": "idle_0001.png"
+                },
+                {
+                    "file": "idle_0002.png"
+                },
+                {
+                    "file": "idle_0002.png"
+                },
+                {
+                    "file": "idle_0003.png"
+                },
+                {
+                    "file": "idle_0003.png"
+                },
+                {
+                    "file": "idle_0003.png"
+                },
+                {
+                    "file": "idle_0004.png"
+                },
+                {
+                    "file": "idle_0004.png"
+                },
+                {
+                    "file": "idle_0004.png"
+                },
+                {
+                    "file": "idle_0005.png"
+                },
+                {
+                    "file": "idle_0005.png"
+                },
+                {
+                    "file": "idle_0005.png"
+                }
+            ]
+        },
+        {
+            "loop": false,
+            "offsets": [
+                0,
+                0
+            ],
+            "fps": 24,
+            "anim": "singUP",
+            "indices": [],
+            "name": "monster up note",
+            "frames": [
+                {
+                    "file": "singUP_0000.png"
+                },
+                {
+                    "file": "singUP_0001.png"
+                }
+            ]
+        },
+        {
+            "loop": false,
+            "offsets": [
+                0,
+                0
+            ],
+            "fps": 24,
+            "anim": "singLEFT",
+            "indices": [],
+            "name": "Monster left note",
+            "frames": [
+                {
+                    "file": "singLEFT_0000.png"
+                },
+                {
+                    "file": "singLEFT_0001.png"
+                }
+            ]
+        },
+        {
+            "loop": false,
+            "offsets": [
+                0,
+                0
+            ],
+            "fps": 24,
+            "anim": "singRIGHT",
+            "indices": [],
+            "name": "Monster Right note",
+            "frames": [
+                {
+                    "file": "singRIGHT_0000.png"
+                },
+                {
+                    "file": "singRIGHT_0001.png"
+                }
+            ]
+        },
+        {
+            "loop": false,
+            "offsets": [
+                0,
+                0
+            ],
+            "fps": 24,
+            "anim": "singDOWN",
+            "indices": [],
+            "name": "monster down",
+            "frames": [
+                {
+                    "file": "singDOWN_0000.png"
+                },
+                {
+                    "file": "singDOWN_0001.png"
+                }
+            ]
+        }
+    ],
+    "no_antialiasing": false,
+    "image": "characters/taki",
+    "position": [
+        0,
+        0
+    ],
+    "healthicon": "taki",
+    "flip_x": false,
+    "healthbar_colors": [
+        255,
+        95,
+        130
+    ],
+    "camera_position": [
+        0,
+        0
+    ],
+    "sing_duration": 4,
+    "scale": 1
+}

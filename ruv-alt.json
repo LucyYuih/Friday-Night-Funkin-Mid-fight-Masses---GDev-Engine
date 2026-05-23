@@ -1,0 +1,485 @@
+{
+    "animations": [
+        {
+            "loop": false,
+            "offsets": [
+                69,
+                2
+            ],
+            "fps": 24,
+            "anim": "singLEFT",
+            "indices": [],
+            "name": "Ruv Left",
+            "frames": [
+                {
+                    "file": "singLEFT_0000.png"
+                },
+                {
+                    "file": "singLEFT_0000.png"
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "frameX": 0,
+                    "frameY": -2
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "frameX": 0,
+                    "frameY": -2
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": 0,
+                    "frameY": -4
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": 0,
+                    "frameY": -4
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": 0,
+                    "frameY": -4
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": 0,
+                    "frameY": -4
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": 0,
+                    "frameY": -4
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": 0,
+                    "frameY": -4
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": 0,
+                    "frameY": -4
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": 0,
+                    "frameY": -4
+                }
+            ]
+        },
+        {
+            "loop": false,
+            "offsets": [
+                0,
+                -22
+            ],
+            "fps": 24,
+            "anim": "singDOWN",
+            "indices": [],
+            "name": "Ruv Down",
+            "frames": [
+                {
+                    "file": "singDOWN_0000.png",
+                    "frameX": -4,
+                    "frameY": -8
+                },
+                {
+                    "file": "singDOWN_0000.png",
+                    "frameX": -4,
+                    "frameY": -8
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameX": -2,
+                    "frameY": -5
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameX": -2,
+                    "frameY": -5
+                },
+                {
+                    "file": "singDOWN_0002.png"
+                },
+                {
+                    "file": "singDOWN_0002.png"
+                },
+                {
+                    "file": "singDOWN_0002.png"
+                },
+                {
+                    "file": "singDOWN_0002.png"
+                },
+                {
+                    "file": "singDOWN_0002.png"
+                },
+                {
+                    "file": "singDOWN_0002.png"
+                },
+                {
+                    "file": "singDOWN_0002.png"
+                },
+                {
+                    "file": "singDOWN_0002.png"
+                }
+            ]
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -10,
+                59
+            ],
+            "fps": 24,
+            "anim": "singUP",
+            "indices": [],
+            "name": "Ruv Up",
+            "frames": [
+                {
+                    "file": "singUP_0000.png"
+                },
+                {
+                    "file": "singUP_0000.png"
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -1,
+                    "frameY": -3
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -1,
+                    "frameY": -3
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -3,
+                    "frameY": -7
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -3,
+                    "frameY": -7
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -3,
+                    "frameY": -7
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -3,
+                    "frameY": -7
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -3,
+                    "frameY": -7
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -3,
+                    "frameY": -7
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -3,
+                    "frameY": -7
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -3,
+                    "frameY": -7
+                }
+            ]
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -20,
+                46
+            ],
+            "fps": 24,
+            "anim": "singRIGHT",
+            "indices": [],
+            "name": "Ruv Right",
+            "frames": [
+                {
+                    "file": "singRIGHT_0000.png",
+                    "frameX": 0,
+                    "frameY": -3
+                },
+                {
+                    "file": "singRIGHT_0000.png",
+                    "frameX": 0,
+                    "frameY": -3
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": -1,
+                    "frameY": -2
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": -1,
+                    "frameY": -2
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -2,
+                    "frameY": 0
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -2,
+                    "frameY": 0
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -2,
+                    "frameY": 0
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -2,
+                    "frameY": 0
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -2,
+                    "frameY": 0
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -2,
+                    "frameY": 0
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -2,
+                    "frameY": 0
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -2,
+                    "frameY": 0
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -2,
+                    "frameY": 0
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -2,
+                    "frameY": 0
+                }
+            ]
+        },
+        {
+            "loop": false,
+            "offsets": [
+                0,
+                0
+            ],
+            "fps": 24,
+            "anim": "idle",
+            "indices": [],
+            "name": "Ruv Idle",
+            "frames": [
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -2,
+                    "frameY": -30
+                },
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -2,
+                    "frameY": -30
+                },
+                {
+                    "file": "idle_0001.png",
+                    "frameX": -1,
+                    "frameY": -19
+                },
+                {
+                    "file": "idle_0001.png",
+                    "frameX": -1,
+                    "frameY": -19
+                },
+                {
+                    "file": "idle_0002.png",
+                    "frameX": 0,
+                    "frameY": -13
+                },
+                {
+                    "file": "idle_0003.png",
+                    "frameX": -2,
+                    "frameY": -5
+                },
+                {
+                    "file": "idle_0003.png",
+                    "frameX": -2,
+                    "frameY": -5
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": -3,
+                    "frameY": 0
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": -3,
+                    "frameY": 0
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": -3,
+                    "frameY": 0
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": -3,
+                    "frameY": 0
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": -3,
+                    "frameY": 0
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": -3,
+                    "frameY": 0
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": -3,
+                    "frameY": 0
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": -3,
+                    "frameY": 0
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": -3,
+                    "frameY": 0
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": -3,
+                    "frameY": 0
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": -3,
+                    "frameY": 0
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": -3,
+                    "frameY": 0
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": -3,
+                    "frameY": 0
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": -3,
+                    "frameY": 0
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": -3,
+                    "frameY": 0
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": -3,
+                    "frameY": 0
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": -3,
+                    "frameY": 0
+                }
+            ]
+        },
+        {
+            "loop": true,
+            "offsets": [
+                70,
+                2
+            ],
+            "anim": "singLEFT-loop",
+            "fps": 24,
+            "name": "Ruv Left",
+            "indices": [
+                12,
+                13,
+                14,
+                15
+            ],
+            "frames": []
+        },
+        {
+            "loop": true,
+            "offsets": [
+                -20,
+                46
+            ],
+            "anim": "singRIGHT-loop",
+            "fps": 24,
+            "name": "Ruv Right",
+            "indices": [
+                15,
+                16,
+                17,
+                18
+            ],
+            "frames": []
+        },
+        {
+            "loop": true,
+            "offsets": [
+                -10,
+                59
+            ],
+            "anim": "singUP-loop",
+            "fps": 24,
+            "name": "Ruv Up",
+            "indices": [
+                56,
+                57,
+                58,
+                59
+            ],
+            "frames": []
+        }
+    ],
+    "no_antialiasing": false,
+    "image": "characters/ruv-alt",
+    "position": [
+        0,
+        0
+    ],
+    "healthicon": "ruv-alt",
+    "flip_x": false,
+    "healthbar_colors": [
+        246,
+        145,
+        197
+    ],
+    "camera_position": [
+        0,
+        0
+    ],
+    "sing_duration": 6.1,
+    "scale": 1
+}

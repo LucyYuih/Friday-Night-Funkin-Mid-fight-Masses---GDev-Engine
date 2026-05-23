@@ -1,0 +1,31 @@
+{
+    "stage_name": "SarStage1",
+    "zoom": 0.75,
+    "positions": {
+        "boyfriend": [
+            640,
+            220
+        ],
+        "girlfriend": [
+            300,
+            50
+        ],
+        "opponent": [
+            -90,
+            200
+        ]
+    },
+    "sprites": [
+        {
+            "tag": "BG",
+            "image": "BG/Stage",
+            "x": -400.0,
+            "y": -600.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.9,
+            "scrollY": 0.9,
+            "animated": false
+        }
+    ]
+}

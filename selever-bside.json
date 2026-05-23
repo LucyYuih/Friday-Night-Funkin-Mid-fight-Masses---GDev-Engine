@@ -1,0 +1,451 @@
+{
+    "animations": [
+        {
+            "offsets": [
+                13,
+                54
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "idle",
+            "indices": [],
+            "name": "SelIdle",
+            "frames": [
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -79,
+                    "frameY": -53
+                },
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -79,
+                    "frameY": -53
+                },
+                {
+                    "file": "idle_0001.png",
+                    "frameX": -74,
+                    "frameY": -54
+                },
+                {
+                    "file": "idle_0002.png",
+                    "frameX": -63,
+                    "frameY": -57
+                },
+                {
+                    "file": "idle_0003.png",
+                    "frameX": -30,
+                    "frameY": -62
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": 0,
+                    "frameY": -69
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": 0,
+                    "frameY": -69
+                },
+                {
+                    "file": "idle_0005.png",
+                    "frameX": -2,
+                    "frameY": -71
+                },
+                {
+                    "file": "idle_0006.png",
+                    "frameX": -21,
+                    "frameY": -63
+                },
+                {
+                    "file": "idle_0007.png",
+                    "frameX": -51,
+                    "frameY": -57
+                }
+            ]
+        },
+        {
+            "offsets": [
+                11,
+                57
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singDOWN",
+            "indices": [],
+            "name": "SelDown",
+            "frames": [
+                {
+                    "file": "singDOWN_0000.png",
+                    "frameX": 0,
+                    "frameY": -114
+                },
+                {
+                    "file": "singDOWN_0000.png",
+                    "frameX": 0,
+                    "frameY": -114
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameX": -16,
+                    "frameY": -112
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameX": -16,
+                    "frameY": -112
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameX": -16,
+                    "frameY": -112
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameX": -16,
+                    "frameY": -112
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameX": -16,
+                    "frameY": -112
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameX": -16,
+                    "frameY": -112
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameX": -16,
+                    "frameY": -112
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameX": -16,
+                    "frameY": -112
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameX": -16,
+                    "frameY": -112
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameX": -16,
+                    "frameY": -112
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameX": -16,
+                    "frameY": -112
+                },
+                {
+                    "file": "singDOWN_0002.png",
+                    "frameX": -11,
+                    "frameY": -114
+                },
+                {
+                    "file": "singDOWN_0002.png",
+                    "frameX": -11,
+                    "frameY": -114
+                }
+            ]
+        },
+        {
+            "offsets": [
+                -20,
+                58
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singLEFT",
+            "indices": [],
+            "name": "SelLeft",
+            "frames": [
+                {
+                    "file": "singLEFT_0000.png",
+                    "frameX": -7,
+                    "frameY": -64
+                },
+                {
+                    "file": "singLEFT_0000.png",
+                    "frameX": -7,
+                    "frameY": -64
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "frameX": -7,
+                    "frameY": -60
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "frameX": -7,
+                    "frameY": -60
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": 0,
+                    "frameY": -63
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": 0,
+                    "frameY": -63
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": 0,
+                    "frameY": -63
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": 0,
+                    "frameY": -63
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": 0,
+                    "frameY": -63
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": 0,
+                    "frameY": -63
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": 0,
+                    "frameY": -63
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": 0,
+                    "frameY": -63
+                }
+            ]
+        },
+        {
+            "offsets": [
+                -10,
+                57
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singRIGHT",
+            "indices": [],
+            "name": "SelRight",
+            "frames": [
+                {
+                    "file": "singRIGHT_0000.png",
+                    "frameX": 0,
+                    "frameY": -34
+                },
+                {
+                    "file": "singRIGHT_0000.png",
+                    "frameX": 0,
+                    "frameY": -34
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": -5,
+                    "frameY": -36
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": -5,
+                    "frameY": -36
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -5,
+                    "frameY": -35
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -5,
+                    "frameY": -35
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -5,
+                    "frameY": -35
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -5,
+                    "frameY": -35
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -5,
+                    "frameY": -35
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -5,
+                    "frameY": -35
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -5,
+                    "frameY": -35
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -5,
+                    "frameY": -35
+                }
+            ]
+        },
+        {
+            "offsets": [
+                10,
+                59
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singUP",
+            "indices": [],
+            "name": "SelUp",
+            "frames": [
+                {
+                    "file": "singUP_0000.png",
+                    "frameX": -21,
+                    "frameY": -1
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -7,
+                    "frameY": 0
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -7,
+                    "frameY": 0
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -7,
+                    "frameY": 0
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -7,
+                    "frameY": 0
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -7,
+                    "frameY": 0
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -7,
+                    "frameY": 0
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -7,
+                    "frameY": 0
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -7,
+                    "frameY": 0
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -7,
+                    "frameY": 0
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -7,
+                    "frameY": 0
+                }
+            ]
+        },
+        {
+            "offsets": [
+                -39,
+                62
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "hey",
+            "indices": [],
+            "name": "SelHey",
+            "frames": [
+                {
+                    "file": "hey_0000.png",
+                    "frameX": -3,
+                    "frameY": -39
+                },
+                {
+                    "file": "hey_0000.png",
+                    "frameX": -3,
+                    "frameY": -39
+                },
+                {
+                    "file": "hey_0001.png",
+                    "frameX": 0,
+                    "frameY": -38
+                },
+                {
+                    "file": "hey_0001.png",
+                    "frameX": 0,
+                    "frameY": -38
+                },
+                {
+                    "file": "hey_0001.png",
+                    "frameX": 0,
+                    "frameY": -38
+                },
+                {
+                    "file": "hey_0001.png",
+                    "frameX": 0,
+                    "frameY": -38
+                },
+                {
+                    "file": "hey_0001.png",
+                    "frameX": 0,
+                    "frameY": -38
+                },
+                {
+                    "file": "hey_0001.png",
+                    "frameX": 0,
+                    "frameY": -38
+                },
+                {
+                    "file": "hey_0001.png",
+                    "frameX": 0,
+                    "frameY": -38
+                },
+                {
+                    "file": "hey_0000.png",
+                    "frameX": -3,
+                    "frameY": -39
+                }
+            ]
+        }
+    ],
+    "no_antialiasing": false,
+    "image": "characters/seleverb",
+    "position": [
+        0,
+        -40
+    ],
+    "healthicon": "bside-selever",
+    "flip_x": false,
+    "healthbar_colors": [
+        155,
+        0,
+        255
+    ],
+    "camera_position": [
+        40,
+        40
+    ],
+    "sing_duration": 4,
+    "scale": 1
+}

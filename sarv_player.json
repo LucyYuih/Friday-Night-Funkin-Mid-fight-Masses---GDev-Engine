@@ -1,0 +1,1147 @@
+{
+    "animations": [
+        {
+            "offsets": [
+                0,
+                0
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "idle",
+            "indices": [],
+            "name": "SarvDarkIdle",
+            "frames": [
+                {
+                    "file": "idle_0000.png"
+                },
+                {
+                    "file": "idle_0000.png"
+                },
+                {
+                    "file": "idle_0000.png"
+                },
+                {
+                    "file": "idle_0000.png"
+                },
+                {
+                    "file": "idle_0000.png"
+                },
+                {
+                    "file": "idle_0000.png"
+                },
+                {
+                    "file": "idle_0000.png"
+                },
+                {
+                    "file": "idle_0000.png"
+                },
+                {
+                    "file": "idle_0000.png"
+                },
+                {
+                    "file": "idle_0000.png"
+                },
+                {
+                    "file": "idle_0000.png"
+                },
+                {
+                    "file": "idle_0001.png"
+                },
+                {
+                    "file": "idle_0001.png"
+                },
+                {
+                    "file": "idle_0002.png"
+                },
+                {
+                    "file": "idle_0003.png"
+                },
+                {
+                    "file": "idle_0004.png"
+                }
+            ]
+        },
+        {
+            "offsets": [
+                0,
+                -10
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singLEFT",
+            "indices": [],
+            "name": "SarvDarkRight",
+            "frames": [
+                {
+                    "file": "singLEFT_0000.png"
+                },
+                {
+                    "file": "singLEFT_0001.png"
+                },
+                {
+                    "file": "singLEFT_0002.png"
+                },
+                {
+                    "file": "singLEFT_0003.png"
+                },
+                {
+                    "file": "singLEFT_0003.png"
+                },
+                {
+                    "file": "singLEFT_0003.png"
+                },
+                {
+                    "file": "singLEFT_0003.png"
+                },
+                {
+                    "file": "singLEFT_0003.png"
+                },
+                {
+                    "file": "singLEFT_0003.png"
+                },
+                {
+                    "file": "singLEFT_0003.png"
+                },
+                {
+                    "file": "singLEFT_0003.png"
+                },
+                {
+                    "file": "singLEFT_0003.png"
+                },
+                {
+                    "file": "singLEFT_0003.png"
+                },
+                {
+                    "file": "singLEFT_0003.png"
+                },
+                {
+                    "file": "singLEFT_0003.png"
+                },
+                {
+                    "file": "singLEFT_0003.png"
+                },
+                {
+                    "file": "singLEFT_0003.png"
+                },
+                {
+                    "file": "singLEFT_0003.png"
+                },
+                {
+                    "file": "singLEFT_0003.png"
+                },
+                {
+                    "file": "singLEFT_0003.png"
+                },
+                {
+                    "file": "singLEFT_0003.png"
+                },
+                {
+                    "file": "singLEFT_0003.png"
+                },
+                {
+                    "file": "singLEFT_0003.png"
+                },
+                {
+                    "file": "singLEFT_0003.png"
+                }
+            ]
+        },
+        {
+            "offsets": [
+                20,
+                -30
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singDOWN",
+            "indices": [],
+            "name": "SarvDarkDown",
+            "frames": [
+                {
+                    "file": "singDOWN_0000.png"
+                },
+                {
+                    "file": "singDOWN_0001.png"
+                },
+                {
+                    "file": "singDOWN_0002.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                }
+            ]
+        },
+        {
+            "offsets": [
+                60,
+                0
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singUP",
+            "indices": [],
+            "name": "SarvDarkUp",
+            "frames": [
+                {
+                    "file": "singUP_0000.png"
+                },
+                {
+                    "file": "singUP_0001.png"
+                },
+                {
+                    "file": "singUP_0002.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                },
+                {
+                    "file": "singUP_0003.png"
+                }
+            ]
+        },
+        {
+            "offsets": [
+                70,
+                -10
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singRIGHT",
+            "indices": [],
+            "name": "SarvDarkLeft",
+            "frames": [
+                {
+                    "file": "singRIGHT_0000.png"
+                },
+                {
+                    "file": "singRIGHT_0001.png"
+                },
+                {
+                    "file": "singRIGHT_0002.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                },
+                {
+                    "file": "singRIGHT_0003.png"
+                }
+            ]
+        },
+        {
+            "offsets": [
+                60,
+                -10
+            ],
+            "loop": true,
+            "fps": 12,
+            "anim": "idle-alt",
+            "indices": [],
+            "name": "TiredSarv",
+            "frames": [
+                {
+                    "file": "idle-alt_0000.png"
+                },
+                {
+                    "file": "idle-alt_0000.png"
+                },
+                {
+                    "file": "idle-alt_0000.png"
+                },
+                {
+                    "file": "idle-alt_0001.png"
+                },
+                {
+                    "file": "idle-alt_0002.png"
+                },
+                {
+                    "file": "idle-alt_0003.png"
+                },
+                {
+                    "file": "idle-alt_0004.png"
+                },
+                {
+                    "file": "idle-alt_0005.png"
+                }
+            ]
+        },
+        {
+            "offsets": [
+                20,
+                -30
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singLEFT-alt",
+            "indices": [],
+            "name": "SarvDarkAltRight",
+            "frames": [
+                {
+                    "file": "singLEFT-alt_0000.png"
+                },
+                {
+                    "file": "singLEFT-alt_0001.png"
+                },
+                {
+                    "file": "singLEFT-alt_0002.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                },
+                {
+                    "file": "singLEFT-alt_0003.png"
+                }
+            ]
+        },
+        {
+            "offsets": [
+                5,
+                -60
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singDOWN-alt",
+            "indices": [],
+            "name": "SarvDarkAltDown",
+            "frames": [
+                {
+                    "file": "singDOWN-alt_0000.png"
+                },
+                {
+                    "file": "singDOWN-alt_0001.png"
+                },
+                {
+                    "file": "singDOWN-alt_0002.png"
+                },
+                {
+                    "file": "singDOWN-alt_0003.png"
+                },
+                {
+                    "file": "singDOWN-alt_0003.png"
+                },
+                {
+                    "file": "singDOWN-alt_0003.png"
+                },
+                {
+                    "file": "singDOWN-alt_0003.png"
+                },
+                {
+                    "file": "singDOWN-alt_0003.png"
+                },
+                {
+                    "file": "singDOWN-alt_0003.png"
+                },
+                {
+                    "file": "singDOWN-alt_0003.png"
+                },
+                {
+                    "file": "singDOWN-alt_0003.png"
+                },
+                {
+                    "file": "singDOWN-alt_0003.png"
+                },
+                {
+                    "file": "singDOWN-alt_0003.png"
+                },
+                {
+                    "file": "singDOWN-alt_0003.png"
+                },
+                {
+                    "file": "singDOWN-alt_0003.png"
+                },
+                {
+                    "file": "singDOWN-alt_0003.png"
+                },
+                {
+                    "file": "singDOWN-alt_0003.png"
+                },
+                {
+                    "file": "singDOWN-alt_0003.png"
+                },
+                {
+                    "file": "singDOWN-alt_0003.png"
+                },
+                {
+                    "file": "singDOWN-alt_0003.png"
+                },
+                {
+                    "file": "singDOWN-alt_0003.png"
+                },
+                {
+                    "file": "singDOWN-alt_0003.png"
+                }
+            ]
+        },
+        {
+            "offsets": [
+                30,
+                0
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singUP-alt",
+            "indices": [],
+            "name": "SarvDarkAltUp",
+            "frames": [
+                {
+                    "file": "singUP-alt_0000.png"
+                },
+                {
+                    "file": "singUP-alt_0001.png"
+                },
+                {
+                    "file": "singUP-alt_0002.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                },
+                {
+                    "file": "singUP-alt_0003.png"
+                }
+            ]
+        },
+        {
+            "offsets": [
+                127,
+                -20
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singRIGHT-alt",
+            "indices": [],
+            "name": "SarvDarkAltLeft",
+            "frames": [
+                {
+                    "file": "singRIGHT-alt_0000.png"
+                },
+                {
+                    "file": "singRIGHT-alt_0001.png"
+                },
+                {
+                    "file": "singRIGHT-alt_0002.png"
+                },
+                {
+                    "file": "singRIGHT-alt_0003.png"
+                },
+                {
+                    "file": "singRIGHT-alt_0003.png"
+                },
+                {
+                    "file": "singRIGHT-alt_0003.png"
+                },
+                {
+                    "file": "singRIGHT-alt_0003.png"
+                },
+                {
+                    "file": "singRIGHT-alt_0003.png"
+                },
+                {
+                    "file": "singRIGHT-alt_0003.png"
+                },
+                {
+                    "file": "singRIGHT-alt_0003.png"
+                },
+                {
+                    "file": "singRIGHT-alt_0003.png"
+                },
+                {
+                    "file": "singRIGHT-alt_0003.png"
+                },
+                {
+                    "file": "singRIGHT-alt_0003.png"
+                },
+                {
+                    "file": "singRIGHT-alt_0003.png"
+                },
+                {
+                    "file": "singRIGHT-alt_0003.png"
+                },
+                {
+                    "file": "singRIGHT-alt_0003.png"
+                },
+                {
+                    "file": "singRIGHT-alt_0003.png"
+                },
+                {
+                    "file": "singRIGHT-alt_0003.png"
+                },
+                {
+                    "file": "singRIGHT-alt_0003.png"
+                },
+                {
+                    "file": "singRIGHT-alt_0003.png"
+                },
+                {
+                    "file": "singRIGHT-alt_0003.png"
+                },
+                {
+                    "file": "singRIGHT-alt_0003.png"
+                },
+                {
+                    "file": "singRIGHT-alt_0003.png"
+                },
+                {
+                    "file": "singRIGHT-alt_0003.png"
+                }
+            ]
+        },
+        {
+            "loop": false,
+            "offsets": [
+                211,
+                9
+            ],
+            "anim": "singLEFTmiss",
+            "fps": 1,
+            "name": "SarvRMiss",
+            "indices": [],
+            "frames": [
+                {
+                    "file": "singLEFTmiss_0000.png"
+                }
+            ]
+        },
+        {
+            "offsets": [
+                132,
+                5
+            ],
+            "loop": false,
+            "fps": 1,
+            "anim": "singDOWNmiss",
+            "indices": [],
+            "name": "SarvDMiss",
+            "frames": [
+                {
+                    "file": "singDOWNmiss_0000.png"
+                }
+            ]
+        },
+        {
+            "offsets": [
+                218,
+                23
+            ],
+            "loop": false,
+            "fps": 1,
+            "anim": "singUPmiss",
+            "indices": [],
+            "name": "SarvUMiss",
+            "frames": [
+                {
+                    "file": "singUPmiss_0000.png"
+                }
+            ]
+        },
+        {
+            "offsets": [
+                211,
+                9
+            ],
+            "loop": false,
+            "fps": 1,
+            "anim": "singRIGHTmiss",
+            "indices": [],
+            "name": "SarvLMiss",
+            "frames": [
+                {
+                    "file": "singRIGHTmiss_0000.png"
+                }
+            ]
+        }
+    ],
+    "no_antialiasing": false,
+    "image": "characters/sarv_player",
+    "position": [
+        0,
+        0
+    ],
+    "healthicon": "sarvente-dark",
+    "flip_x": false,
+    "healthbar_colors": [
+        236,
+        114,
+        174
+    ],
+    "camera_position": [
+        60,
+        150
+    ],
+    "sing_duration": 4,
+    "scale": 1
+}

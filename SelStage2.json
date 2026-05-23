@@ -1,0 +1,144 @@
+{
+    "stage_name": "SelStage2",
+    "zoom": 0.85,
+    "positions": {
+        "boyfriend": [
+            800,
+            220
+        ],
+        "girlfriend": [
+            500,
+            50
+        ],
+        "opponent": [
+            -100,
+            -300
+        ]
+    },
+    "sprites": [
+        {
+            "tag": "BG",
+            "image": "BG/GStage",
+            "x": -420.0,
+            "y": -600.0,
+            "scaleX": 1.1,
+            "scaleY": 1.1,
+            "scrollX": 0.9,
+            "scrollY": 0.9,
+            "animated": false
+        },
+        {
+            "tag": "animated",
+            "image": "selci",
+            "x": 200.0,
+            "y": -400.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.9,
+            "scrollY": 0.9,
+            "animated": true,
+            "frames": [
+                {
+                    "image": "stages/selci/en0000_0000.png",
+                    "tX": -44,
+                    "tY": -44
+                },
+                {
+                    "image": "stages/selci/en0001_0001.png",
+                    "tX": -39,
+                    "tY": -39
+                },
+                {
+                    "image": "stages/selci/en0002_0002.png",
+                    "tX": -35,
+                    "tY": -35
+                },
+                {
+                    "image": "stages/selci/en0003_0003.png",
+                    "tX": -29,
+                    "tY": -29
+                },
+                {
+                    "image": "stages/selci/en0004_0004.png",
+                    "tX": -25,
+                    "tY": -25
+                },
+                {
+                    "image": "stages/selci/en0005_0005.png",
+                    "tX": -19,
+                    "tY": -19
+                },
+                {
+                    "image": "stages/selci/en0006_0006.png",
+                    "tX": -15,
+                    "tY": -15
+                },
+                {
+                    "image": "stages/selci/en0007_0007.png",
+                    "tX": -10,
+                    "tY": -10
+                },
+                {
+                    "image": "stages/selci/en0008_0008.png",
+                    "tX": -5,
+                    "tY": -5
+                },
+                {
+                    "image": "stages/selci/en0009_0009.png",
+                    "tX": 0,
+                    "tY": 0
+                },
+                {
+                    "image": "stages/selci/en0010_0010.png",
+                    "tX": -4,
+                    "tY": -4
+                },
+                {
+                    "image": "stages/selci/en0011_0011.png",
+                    "tX": -9,
+                    "tY": -9
+                },
+                {
+                    "image": "stages/selci/en0012_0012.png",
+                    "tX": -13,
+                    "tY": -13
+                },
+                {
+                    "image": "stages/selci/en0013_0013.png",
+                    "tX": -18,
+                    "tY": -18
+                },
+                {
+                    "image": "stages/selci/en0014_0014.png",
+                    "tX": -22,
+                    "tY": -22
+                },
+                {
+                    "image": "stages/selci/en0015_0015.png",
+                    "tX": -27,
+                    "tY": -27
+                },
+                {
+                    "image": "stages/selci/en0016_0016.png",
+                    "tX": -31,
+                    "tY": -31
+                },
+                {
+                    "image": "stages/selci/en0017_0017.png",
+                    "tX": -36,
+                    "tY": -36
+                },
+                {
+                    "image": "stages/selci/en0018_0018.png",
+                    "tX": -40,
+                    "tY": -40
+                },
+                {
+                    "image": "stages/selci/en0019_0019.png",
+                    "tX": -44,
+                    "tY": -44
+                }
+            ]
+        }
+    ]
+}

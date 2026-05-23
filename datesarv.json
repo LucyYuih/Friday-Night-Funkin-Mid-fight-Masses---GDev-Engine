@@ -1,0 +1,398 @@
+{
+    "animations": [
+        {
+            "offsets": [
+                -16,
+                -1
+            ],
+            "indices": [],
+            "fps": 24,
+            "anim": "singDOWN",
+            "loop": false,
+            "name": "SDown",
+            "frames": [
+                {
+                    "file": "singDOWN_0000.png",
+                    "frameX": -38,
+                    "frameY": -35
+                },
+                {
+                    "file": "singDOWN_0000.png",
+                    "frameX": -38,
+                    "frameY": -35
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameX": -23,
+                    "frameY": -18
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameX": -23,
+                    "frameY": -18
+                },
+                {
+                    "file": "singDOWN_0002.png"
+                },
+                {
+                    "file": "singDOWN_0002.png"
+                },
+                {
+                    "file": "singDOWN_0002.png"
+                },
+                {
+                    "file": "singDOWN_0002.png"
+                },
+                {
+                    "file": "singDOWN_0002.png"
+                },
+                {
+                    "file": "singDOWN_0002.png"
+                },
+                {
+                    "file": "singDOWN_0002.png"
+                },
+                {
+                    "file": "singDOWN_0002.png"
+                },
+                {
+                    "file": "singDOWN_0002.png"
+                },
+                {
+                    "file": "singDOWN_0002.png"
+                },
+                {
+                    "file": "singDOWN_0002.png"
+                }
+            ]
+        },
+        {
+            "offsets": [
+                -28,
+                -10
+            ],
+            "indices": [],
+            "fps": 24,
+            "anim": "singLEFT",
+            "loop": false,
+            "name": "SLeft",
+            "frames": [
+                {
+                    "file": "singLEFT_0000.png",
+                    "frameX": -4,
+                    "frameY": -26
+                },
+                {
+                    "file": "singLEFT_0000.png",
+                    "frameX": -4,
+                    "frameY": -26
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "frameX": -4,
+                    "frameY": -13
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "frameX": -4,
+                    "frameY": -13
+                },
+                {
+                    "file": "singLEFT_0002.png"
+                },
+                {
+                    "file": "singLEFT_0002.png"
+                },
+                {
+                    "file": "singLEFT_0002.png"
+                },
+                {
+                    "file": "singLEFT_0002.png"
+                },
+                {
+                    "file": "singLEFT_0002.png"
+                },
+                {
+                    "file": "singLEFT_0002.png"
+                },
+                {
+                    "file": "singLEFT_0002.png"
+                },
+                {
+                    "file": "singLEFT_0002.png"
+                },
+                {
+                    "file": "singLEFT_0002.png"
+                },
+                {
+                    "file": "singLEFT_0002.png"
+                },
+                {
+                    "file": "singLEFT_0002.png"
+                }
+            ]
+        },
+        {
+            "offsets": [
+                -12,
+                -21
+            ],
+            "indices": [],
+            "fps": 24,
+            "anim": "singRIGHT",
+            "loop": false,
+            "name": "SRight",
+            "frames": [
+                {
+                    "file": "singRIGHT_0000.png",
+                    "frameX": 0,
+                    "frameY": -15
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": 0,
+                    "frameY": -8
+                },
+                {
+                    "file": "singRIGHT_0002.png"
+                },
+                {
+                    "file": "singRIGHT_0002.png"
+                },
+                {
+                    "file": "singRIGHT_0002.png"
+                },
+                {
+                    "file": "singRIGHT_0002.png"
+                },
+                {
+                    "file": "singRIGHT_0002.png"
+                },
+                {
+                    "file": "singRIGHT_0002.png"
+                },
+                {
+                    "file": "singRIGHT_0002.png"
+                },
+                {
+                    "file": "singRIGHT_0002.png"
+                },
+                {
+                    "file": "singRIGHT_0002.png"
+                },
+                {
+                    "file": "singRIGHT_0002.png"
+                },
+                {
+                    "file": "singRIGHT_0002.png"
+                },
+                {
+                    "file": "singRIGHT_0002.png"
+                },
+                {
+                    "file": "singRIGHT_0002.png"
+                },
+                {
+                    "file": "singRIGHT_0002.png"
+                },
+                {
+                    "file": "singRIGHT_0002.png"
+                },
+                {
+                    "file": "singRIGHT_0002.png"
+                },
+                {
+                    "file": "singRIGHT_0002.png"
+                },
+                {
+                    "file": "singRIGHT_0002.png"
+                }
+            ]
+        },
+        {
+            "offsets": [
+                13,
+                -11
+            ],
+            "indices": [],
+            "fps": 24,
+            "anim": "singUP",
+            "loop": false,
+            "name": "SUp",
+            "frames": [
+                {
+                    "file": "singUP_0000.png",
+                    "frameX": 0,
+                    "frameY": -25
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": 0,
+                    "frameY": -14
+                },
+                {
+                    "file": "singUP_0002.png"
+                },
+                {
+                    "file": "singUP_0002.png"
+                },
+                {
+                    "file": "singUP_0002.png"
+                },
+                {
+                    "file": "singUP_0002.png"
+                },
+                {
+                    "file": "singUP_0002.png"
+                },
+                {
+                    "file": "singUP_0002.png"
+                },
+                {
+                    "file": "singUP_0002.png"
+                },
+                {
+                    "file": "singUP_0002.png"
+                },
+                {
+                    "file": "singUP_0002.png"
+                },
+                {
+                    "file": "singUP_0002.png"
+                },
+                {
+                    "file": "singUP_0002.png"
+                },
+                {
+                    "file": "singUP_0002.png"
+                },
+                {
+                    "file": "singUP_0002.png"
+                }
+            ]
+        },
+        {
+            "offsets": [
+                72,
+                17
+            ],
+            "indices": [],
+            "fps": 24,
+            "anim": "idle",
+            "loop": false,
+            "name": "Saidle",
+            "frames": [
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -71,
+                    "frameY": -24
+                },
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -71,
+                    "frameY": -24
+                },
+                {
+                    "file": "idle_0001.png",
+                    "frameX": -47,
+                    "frameY": -16
+                },
+                {
+                    "file": "idle_0002.png",
+                    "frameX": -47,
+                    "frameY": -16
+                },
+                {
+                    "file": "idle_0003.png",
+                    "frameX": -23,
+                    "frameY": -7
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": -23,
+                    "frameY": -7
+                },
+                {
+                    "file": "idle_0005.png"
+                },
+                {
+                    "file": "idle_0005.png"
+                },
+                {
+                    "file": "idle_0006.png",
+                    "frameX": -20,
+                    "frameY": -5
+                },
+                {
+                    "file": "idle_0006.png",
+                    "frameX": -20,
+                    "frameY": -6
+                },
+                {
+                    "file": "idle_0007.png",
+                    "frameX": -40,
+                    "frameY": -13
+                },
+                {
+                    "file": "idle_0007.png",
+                    "frameX": -40,
+                    "frameY": -13
+                },
+                {
+                    "file": "idle_0008.png",
+                    "frameX": -61,
+                    "frameY": -21
+                },
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -71,
+                    "frameY": -24
+                },
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -71,
+                    "frameY": -24
+                },
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -71,
+                    "frameY": -24
+                },
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -71,
+                    "frameY": -24
+                },
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -71,
+                    "frameY": -24
+                },
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -71,
+                    "frameY": -24
+                }
+            ]
+        }
+    ],
+    "no_antialiasing": false,
+    "image": "characters/heartsa3",
+    "position": [
+        -30,
+        -10
+    ],
+    "healthicon": "iconsar2",
+    "flip_x": false,
+    "healthbar_colors": [
+        212,
+        100,
+        180
+    ],
+    "camera_position": [
+        -50,
+        -290
+    ],
+    "sing_duration": 5,
+    "scale": 1
+}

@@ -1,0 +1,31 @@
+{
+    "stage_name": "churchDark",
+    "zoom": 0.7,
+    "positions": {
+        "boyfriend": [
+            860,
+            95
+        ],
+        "girlfriend": [
+            275,
+            -95
+        ],
+        "opponent": [
+            -50,
+            80
+        ]
+    },
+    "sprites": [
+        {
+            "tag": "churchDark",
+            "image": "church4/base",
+            "x": -550.0,
+            "y": -900.0,
+            "scaleX": 1.2,
+            "scaleY": 1.2,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "animated": false
+        }
+    ]
+}

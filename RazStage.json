@@ -1,0 +1,31 @@
+{
+    "stage_name": "RazStage",
+    "zoom": 0.88,
+    "positions": {
+        "boyfriend": [
+            640,
+            220
+        ],
+        "girlfriend": [
+            300,
+            50
+        ],
+        "opponent": [
+            -70,
+            220
+        ]
+    },
+    "sprites": [
+        {
+            "tag": "BG",
+            "image": "BG/SelStage",
+            "x": -400.0,
+            "y": -600.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.9,
+            "scrollY": 0.9,
+            "animated": false
+        }
+    ]
+}

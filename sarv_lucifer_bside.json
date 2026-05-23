@@ -1,0 +1,439 @@
+{
+    "animations": [
+        {
+            "loop": false,
+            "offsets": [
+                20,
+                -3
+            ],
+            "anim": "singLEFT",
+            "fps": 24,
+            "name": "LuciferSarvLeft",
+            "indices": [],
+            "frames": [
+                {
+                    "file": "singLEFT_0000.png",
+                    "frameX": 0,
+                    "frameY": -84
+                },
+                {
+                    "file": "singLEFT_0000.png",
+                    "frameX": 0,
+                    "frameY": -84
+                },
+                {
+                    "file": "singLEFT_0000.png",
+                    "frameX": 0,
+                    "frameY": -84
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "frameX": -2,
+                    "frameY": -86
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "frameX": -2,
+                    "frameY": -86
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "frameX": -2,
+                    "frameY": -86
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": 0,
+                    "frameY": -83
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": 0,
+                    "frameY": -83
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": 0,
+                    "frameY": -83
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": 0,
+                    "frameY": -83
+                }
+            ]
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -20,
+                34
+            ],
+            "anim": "singDOWN",
+            "fps": 24,
+            "name": "LuciferSarvDown",
+            "indices": [],
+            "frames": [
+                {
+                    "file": "singDOWN_0000.png",
+                    "frameX": 0,
+                    "frameY": -142
+                },
+                {
+                    "file": "singDOWN_0000.png",
+                    "frameX": 0,
+                    "frameY": -142
+                },
+                {
+                    "file": "singDOWN_0000.png",
+                    "frameX": 0,
+                    "frameY": -142
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameX": 0,
+                    "frameY": -143
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameX": 0,
+                    "frameY": -143
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameX": 0,
+                    "frameY": -143
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameX": 0,
+                    "frameY": -143
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameX": 0,
+                    "frameY": -143
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameX": 0,
+                    "frameY": -143
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameX": 0,
+                    "frameY": -143
+                }
+            ]
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -3,
+                35
+            ],
+            "anim": "singRIGHT",
+            "fps": 24,
+            "name": "LuciferSarvRight",
+            "indices": [],
+            "frames": [
+                {
+                    "file": "singRIGHT_0000.png",
+                    "frameX": 0,
+                    "frameY": -101
+                },
+                {
+                    "file": "singRIGHT_0000.png",
+                    "frameX": 0,
+                    "frameY": -101
+                },
+                {
+                    "file": "singRIGHT_0000.png",
+                    "frameX": 0,
+                    "frameY": -101
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": -7,
+                    "frameY": -111
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": -7,
+                    "frameY": -111
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": -7,
+                    "frameY": -111
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": -7,
+                    "frameY": -111
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": -7,
+                    "frameY": -111
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -9,
+                    "frameY": -108
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -9,
+                    "frameY": -108
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -9,
+                    "frameY": -108
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -9,
+                    "frameY": -108
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -9,
+                    "frameY": -108
+                }
+            ]
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -36,
+                -12
+            ],
+            "anim": "singUP",
+            "fps": 24,
+            "name": "LuciferSarvUp",
+            "indices": [],
+            "frames": [
+                {
+                    "file": "singUP_0000.png"
+                },
+                {
+                    "file": "singUP_0000.png"
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -2,
+                    "frameY": 0
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -2,
+                    "frameY": 0
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -2,
+                    "frameY": 0
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -2,
+                    "frameY": 0
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -2,
+                    "frameY": 0
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -2,
+                    "frameY": 0
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -4,
+                    "frameY": -4
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -4,
+                    "frameY": -4
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -4,
+                    "frameY": -4
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -4,
+                    "frameY": -4
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -4,
+                    "frameY": -4
+                }
+            ]
+        },
+        {
+            "loop": false,
+            "offsets": [
+                0,
+                -1
+            ],
+            "anim": "idle",
+            "fps": 24,
+            "name": "LuciferSarvIdle",
+            "indices": [],
+            "frames": [
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -5,
+                    "frameY": -17
+                },
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -5,
+                    "frameY": -17
+                },
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -5,
+                    "frameY": -17
+                },
+                {
+                    "file": "idle_0001.png",
+                    "frameX": -5,
+                    "frameY": -20
+                },
+                {
+                    "file": "idle_0001.png",
+                    "frameX": -5,
+                    "frameY": -20
+                },
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -5,
+                    "frameY": -17
+                },
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -5,
+                    "frameY": -17
+                },
+                {
+                    "file": "idle_0002.png",
+                    "frameX": -5,
+                    "frameY": -19
+                },
+                {
+                    "file": "idle_0003.png",
+                    "frameX": -5,
+                    "frameY": -17
+                },
+                {
+                    "file": "idle_0003.png",
+                    "frameX": -5,
+                    "frameY": -17
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": -5,
+                    "frameY": -18
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": -5,
+                    "frameY": -18
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": -5,
+                    "frameY": -18
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": -5,
+                    "frameY": -18
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": -5,
+                    "frameY": -18
+                },
+                {
+                    "file": "idle_0003.png",
+                    "frameX": -5,
+                    "frameY": -17
+                },
+                {
+                    "file": "idle_0003.png",
+                    "frameX": -5,
+                    "frameY": -17
+                },
+                {
+                    "file": "idle_0002.png",
+                    "frameX": -5,
+                    "frameY": -19
+                },
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -5,
+                    "frameY": -17
+                },
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -5,
+                    "frameY": -17
+                },
+                {
+                    "file": "idle_0001.png",
+                    "frameX": -5,
+                    "frameY": -20
+                },
+                {
+                    "file": "idle_0001.png",
+                    "frameX": -5,
+                    "frameY": -20
+                },
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -5,
+                    "frameY": -17
+                },
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -5,
+                    "frameY": -17
+                },
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -5,
+                    "frameY": -17
+                }
+            ]
+        }
+    ],
+    "no_antialiasing": false,
+    "image": "characters/lucib",
+    "position": [
+        -150,
+        -400
+    ],
+    "healthicon": "bside-sarvente-lucifer",
+    "flip_x": false,
+    "healthbar_colors": [
+        0,
+        255,
+        155
+    ],
+    "camera_position": [
+        10,
+        30
+    ],
+    "sing_duration": 4,
+    "scale": 0.95
+}

@@ -1,0 +1,499 @@
+{
+    "animations": [
+        {
+            "offsets": [
+                -31,
+                5
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "idle",
+            "indices": [],
+            "name": "Sar idole",
+            "frames": [
+                {
+                    "file": "idle_0000.png"
+                },
+                {
+                    "file": "idle_0000.png"
+                },
+                {
+                    "file": "idle_0001.png",
+                    "frameX": -15,
+                    "frameY": -7
+                },
+                {
+                    "file": "idle_0001.png",
+                    "frameX": -15,
+                    "frameY": -7
+                },
+                {
+                    "file": "idle_0002.png",
+                    "frameX": -37,
+                    "frameY": -15
+                },
+                {
+                    "file": "idle_0002.png",
+                    "frameX": -37,
+                    "frameY": -15
+                },
+                {
+                    "file": "idle_0003.png",
+                    "frameX": -55,
+                    "frameY": -23
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": -55,
+                    "frameY": -23
+                },
+                {
+                    "file": "idle_0005.png",
+                    "frameX": -74,
+                    "frameY": -31
+                },
+                {
+                    "file": "idle_0005.png",
+                    "frameX": -74,
+                    "frameY": -31
+                },
+                {
+                    "file": "idle_0005.png",
+                    "frameX": -74,
+                    "frameY": -31
+                },
+                {
+                    "file": "idle_0005.png",
+                    "frameX": -74,
+                    "frameY": -31
+                },
+                {
+                    "file": "idle_0005.png",
+                    "frameX": -74,
+                    "frameY": -31
+                },
+                {
+                    "file": "idle_0005.png",
+                    "frameX": -74,
+                    "frameY": -31
+                }
+            ]
+        },
+        {
+            "offsets": [
+                -10,
+                3
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singLEFT",
+            "indices": [],
+            "name": "Sar Left",
+            "frames": [
+                {
+                    "file": "singLEFT_0000.png",
+                    "frameX": 0,
+                    "frameY": -5
+                },
+                {
+                    "file": "singLEFT_0000.png"
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "frameX": -6,
+                    "frameY": -10
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "frameX": -6,
+                    "frameY": -10
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": -19,
+                    "frameY": -20
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": -19,
+                    "frameY": -20
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": -19,
+                    "frameY": -20
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": -19,
+                    "frameY": -20
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": -19,
+                    "frameY": -20
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": -19,
+                    "frameY": -20
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": -19,
+                    "frameY": -20
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": -19,
+                    "frameY": -20
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": -19,
+                    "frameY": -20
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": -19,
+                    "frameY": -20
+                }
+            ]
+        },
+        {
+            "offsets": [
+                -69,
+                -20
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singUP",
+            "indices": [],
+            "name": "Sar UP",
+            "frames": [
+                {
+                    "file": "singUP_0000.png"
+                },
+                {
+                    "file": "singUP_0000.png"
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -11,
+                    "frameY": -6
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -11,
+                    "frameY": -6
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -11,
+                    "frameY": -6
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -11,
+                    "frameY": -6
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -11,
+                    "frameY": -6
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -11,
+                    "frameY": -6
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -11,
+                    "frameY": -6
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -11,
+                    "frameY": -6
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -11,
+                    "frameY": -6
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -11,
+                    "frameY": -6
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -11,
+                    "frameY": -6
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -11,
+                    "frameY": -6
+                }
+            ]
+        },
+        {
+            "offsets": [
+                -75,
+                4
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singRIGHT",
+            "indices": [],
+            "name": "Sar right",
+            "frames": [
+                {
+                    "file": "singRIGHT_0000.png"
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": 0,
+                    "frameY": -13
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": 0,
+                    "frameY": -13
+                },
+                {
+                    "file": "singRIGHT_0003.png",
+                    "frameX": -31,
+                    "frameY": -25
+                },
+                {
+                    "file": "singRIGHT_0003.png",
+                    "frameX": -31,
+                    "frameY": -25
+                },
+                {
+                    "file": "singRIGHT_0003.png",
+                    "frameX": -31,
+                    "frameY": -25
+                },
+                {
+                    "file": "singRIGHT_0003.png",
+                    "frameX": -31,
+                    "frameY": -25
+                },
+                {
+                    "file": "singRIGHT_0003.png",
+                    "frameX": -31,
+                    "frameY": -25
+                },
+                {
+                    "file": "singRIGHT_0003.png",
+                    "frameX": -31,
+                    "frameY": -25
+                },
+                {
+                    "file": "singRIGHT_0003.png",
+                    "frameX": -31,
+                    "frameY": -25
+                },
+                {
+                    "file": "singRIGHT_0003.png",
+                    "frameX": -31,
+                    "frameY": -25
+                },
+                {
+                    "file": "singRIGHT_0003.png",
+                    "frameX": -31,
+                    "frameY": -25
+                },
+                {
+                    "file": "singRIGHT_0003.png",
+                    "frameX": -31,
+                    "frameY": -25
+                },
+                {
+                    "file": "singRIGHT_0003.png",
+                    "frameX": -31,
+                    "frameY": -25
+                }
+            ]
+        },
+        {
+            "offsets": [
+                34,
+                41
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singDOWN",
+            "indices": [],
+            "name": "Sar Down",
+            "frames": [
+                {
+                    "file": "singDOWN_0000.png"
+                },
+                {
+                    "file": "singDOWN_0000.png"
+                },
+                {
+                    "file": "singDOWN_0001.png"
+                },
+                {
+                    "file": "singDOWN_0001.png"
+                },
+                {
+                    "file": "singDOWN_0002.png",
+                    "frameX": -30,
+                    "frameY": -31
+                },
+                {
+                    "file": "singDOWN_0002.png",
+                    "frameX": -30,
+                    "frameY": -31
+                },
+                {
+                    "file": "singDOWN_0002.png",
+                    "frameX": -30,
+                    "frameY": -31
+                },
+                {
+                    "file": "singDOWN_0002.png",
+                    "frameX": -30,
+                    "frameY": -31
+                },
+                {
+                    "file": "singDOWN_0002.png",
+                    "frameX": -30,
+                    "frameY": -31
+                },
+                {
+                    "file": "singDOWN_0002.png",
+                    "frameX": -30,
+                    "frameY": -31
+                },
+                {
+                    "file": "singDOWN_0002.png",
+                    "frameX": -30,
+                    "frameY": -31
+                },
+                {
+                    "file": "singDOWN_0002.png",
+                    "frameX": -30,
+                    "frameY": -31
+                },
+                {
+                    "file": "singDOWN_0002.png",
+                    "frameX": -30,
+                    "frameY": -31
+                },
+                {
+                    "file": "singDOWN_0002.png",
+                    "frameX": -30,
+                    "frameY": -31
+                }
+            ]
+        },
+        {
+            "offsets": [
+                25,
+                28
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "Hey",
+            "indices": [],
+            "name": "Sar Hey",
+            "frames": [
+                {
+                    "file": "Hey_0000.png"
+                },
+                {
+                    "file": "Hey_0001.png",
+                    "frameX": -9,
+                    "frameY": 0
+                },
+                {
+                    "file": "Hey_0001.png",
+                    "frameX": -9,
+                    "frameY": 0
+                },
+                {
+                    "file": "Hey_0001.png",
+                    "frameX": -9,
+                    "frameY": 0
+                },
+                {
+                    "file": "Hey_0001.png",
+                    "frameX": -9,
+                    "frameY": 0
+                },
+                {
+                    "file": "Hey_0001.png",
+                    "frameX": -9,
+                    "frameY": 0
+                },
+                {
+                    "file": "Hey_0001.png",
+                    "frameX": -9,
+                    "frameY": 0
+                },
+                {
+                    "file": "Hey_0001.png",
+                    "frameX": -9,
+                    "frameY": 0
+                },
+                {
+                    "file": "Hey_0001.png",
+                    "frameX": -9,
+                    "frameY": 0
+                },
+                {
+                    "file": "Hey_0001.png",
+                    "frameX": -9,
+                    "frameY": 0
+                },
+                {
+                    "file": "Hey_0001.png",
+                    "frameX": -9,
+                    "frameY": 0
+                },
+                {
+                    "file": "Hey_0001.png",
+                    "frameX": -9,
+                    "frameY": 0
+                },
+                {
+                    "file": "Hey_0001.png",
+                    "frameX": -9,
+                    "frameY": 0
+                },
+                {
+                    "file": "Hey_0001.png",
+                    "frameX": -9,
+                    "frameY": 0
+                }
+            ]
+        }
+    ],
+    "no_antialiasing": false,
+    "image": "characters/Sarvantes sheet",
+    "position": [
+        -20,
+        -150
+    ],
+    "healthicon": "iconsar",
+    "flip_x": false,
+    "healthbar_colors": [
+        212,
+        100,
+        180
+    ],
+    "camera_position": [
+        70,
+        120
+    ],
+    "sing_duration": 6.1,
+    "scale": 0.9
+}

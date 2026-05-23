@@ -1,0 +1,31 @@
+{
+    "stage_name": "Darlingstage",
+    "zoom": 0.99,
+    "positions": {
+        "boyfriend": [
+            640,
+            220
+        ],
+        "girlfriend": [
+            300,
+            50
+        ],
+        "opponent": [
+            -70,
+            220
+        ]
+    },
+    "sprites": [
+        {
+            "tag": "Dalinbg",
+            "image": "Dalinbg",
+            "x": 90.0,
+            "y": 10.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.2,
+            "scrollY": 0.2,
+            "animated": false
+        }
+    ]
+}

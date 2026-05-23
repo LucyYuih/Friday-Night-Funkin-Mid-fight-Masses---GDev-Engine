@@ -1,0 +1,419 @@
+{
+    "animations": [
+        {
+            "offsets": [
+                126,
+                -130
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "idle",
+            "indices": [],
+            "name": "SarventeIdle",
+            "frames": [
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -39,
+                    "frameY": 0
+                },
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -39,
+                    "frameY": 0
+                },
+                {
+                    "file": "idle_0001.png",
+                    "frameX": -22,
+                    "frameY": -2
+                },
+                {
+                    "file": "idle_0002.png",
+                    "frameX": -8,
+                    "frameY": -5
+                },
+                {
+                    "file": "idle_0002.png",
+                    "frameX": -8,
+                    "frameY": -5
+                },
+                {
+                    "file": "idle_0003.png",
+                    "frameX": 0,
+                    "frameY": -5
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": -34,
+                    "frameY": 0
+                },
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -39,
+                    "frameY": 0
+                },
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -39,
+                    "frameY": 0
+                },
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -39,
+                    "frameY": 0
+                },
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -39,
+                    "frameY": 0
+                },
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -39,
+                    "frameY": 0
+                },
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -39,
+                    "frameY": 0
+                }
+            ]
+        },
+        {
+            "loop": false,
+            "offsets": [
+                43,
+                -75
+            ],
+            "anim": "singUP",
+            "fps": 24,
+            "name": "SarventeUp",
+            "indices": [],
+            "frames": [
+                {
+                    "file": "singUP_0000.png",
+                    "frameX": -11,
+                    "frameY": -3
+                },
+                {
+                    "file": "singUP_0000.png",
+                    "frameX": -11,
+                    "frameY": -3
+                },
+                {
+                    "file": "singUP_0001.png"
+                },
+                {
+                    "file": "singUP_0001.png"
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -2,
+                    "frameY": 0
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -2,
+                    "frameY": 0
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -2,
+                    "frameY": 0
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -2,
+                    "frameY": 0
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -2,
+                    "frameY": 0
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -2,
+                    "frameY": 0
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -2,
+                    "frameY": 0
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -2,
+                    "frameY": 0
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -2,
+                    "frameY": 0
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -2,
+                    "frameY": 0
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -2,
+                    "frameY": 0
+                }
+            ]
+        },
+        {
+            "loop": false,
+            "offsets": [
+                125,
+                -119
+            ],
+            "anim": "singRIGHT",
+            "fps": 24,
+            "name": "SarventeRight",
+            "indices": [],
+            "frames": [
+                {
+                    "file": "singRIGHT_0000.png"
+                },
+                {
+                    "file": "singRIGHT_0000.png"
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": -11,
+                    "frameY": 0
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": -11,
+                    "frameY": 0
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -11,
+                    "frameY": -3
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -11,
+                    "frameY": -3
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -11,
+                    "frameY": -3
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -11,
+                    "frameY": -3
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -11,
+                    "frameY": -3
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -11,
+                    "frameY": -3
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -11,
+                    "frameY": -3
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -11,
+                    "frameY": -3
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -11,
+                    "frameY": -3
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -11,
+                    "frameY": -3
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -11,
+                    "frameY": -3
+                }
+            ]
+        },
+        {
+            "loop": false,
+            "offsets": [
+                169,
+                -140
+            ],
+            "anim": "singLEFT",
+            "fps": 24,
+            "name": "SarventeLeft",
+            "indices": [],
+            "frames": [
+                {
+                    "file": "singLEFT_0000.png",
+                    "frameX": -3,
+                    "frameY": -1
+                },
+                {
+                    "file": "singLEFT_0000.png",
+                    "frameX": -3,
+                    "frameY": -1
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "frameX": -1,
+                    "frameY": 0
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "frameX": -1,
+                    "frameY": 0
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": 0,
+                    "frameY": -3
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": 0,
+                    "frameY": -3
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": 0,
+                    "frameY": -3
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": 0,
+                    "frameY": -3
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": 0,
+                    "frameY": -3
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": 0,
+                    "frameY": -3
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": 0,
+                    "frameY": -3
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": 0,
+                    "frameY": -3
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": 0,
+                    "frameY": -3
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": 0,
+                    "frameY": -3
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": 0,
+                    "frameY": -3
+                }
+            ]
+        },
+        {
+            "offsets": [
+                184,
+                -179
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singDOWN",
+            "indices": [],
+            "name": "SarventeDown",
+            "frames": [
+                {
+                    "file": "singDOWN_0000.png"
+                },
+                {
+                    "file": "singDOWN_0000.png"
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameX": -8,
+                    "frameY": -5
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameX": -8,
+                    "frameY": -5
+                },
+                {
+                    "file": "singDOWN_0000.png"
+                },
+                {
+                    "file": "singDOWN_0000.png"
+                },
+                {
+                    "file": "singDOWN_0000.png"
+                },
+                {
+                    "file": "singDOWN_0000.png"
+                },
+                {
+                    "file": "singDOWN_0000.png"
+                },
+                {
+                    "file": "singDOWN_0000.png"
+                },
+                {
+                    "file": "singDOWN_0000.png"
+                },
+                {
+                    "file": "singDOWN_0000.png"
+                },
+                {
+                    "file": "singDOWN_0000.png"
+                },
+                {
+                    "file": "singDOWN_0000.png"
+                },
+                {
+                    "file": "singDOWN_0000.png"
+                }
+            ]
+        }
+    ],
+    "no_antialiasing": false,
+    "image": "characters/sarvente_pixel",
+    "position": [
+        0,
+        0
+    ],
+    "healthicon": "sarv-ruv-pixel",
+    "flip_x": false,
+    "healthbar_colors": [
+        255,
+        195,
+        235
+    ],
+    "camera_position": [
+        100,
+        250
+    ],
+    "sing_duration": 4,
+    "scale": 0.8
+}

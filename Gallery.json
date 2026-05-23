@@ -1,0 +1,108 @@
+{
+    "stage_name": "Gallery",
+    "zoom": 0.6,
+    "positions": {
+        "boyfriend": [
+            2300,
+            1200
+        ],
+        "girlfriend": [
+            0,
+            0
+        ],
+        "opponent": [
+            3700,
+            600
+        ]
+    },
+    "sprites": [
+        {
+            "tag": "fon",
+            "image": "Gback",
+            "x": 0.0,
+            "y": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "animated": false
+        },
+        {
+            "tag": "fon2",
+            "image": "Gback",
+            "x": 1286.0,
+            "y": 0.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "animated": false
+        },
+        {
+            "tag": "bglogo",
+            "image": "gallery/onCreate/downPart",
+            "x": 0.0,
+            "y": 500.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "animated": false
+        },
+        {
+            "tag": "bglogo2",
+            "image": "gallery/onCreate/upPart",
+            "x": 0.0,
+            "y": -500.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "animated": false
+        },
+        {
+            "tag": "bglogo3",
+            "image": "gallery/onCreate/upPart",
+            "x": 1280.0,
+            "y": -500.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "animated": false
+        },
+        {
+            "tag": "logo",
+            "image": "gallery/onCreate/logo",
+            "x": 0.0,
+            "y": 500.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "animated": false
+        },
+        {
+            "tag": "RightArrow",
+            "image": "arrow2",
+            "x": 1100.0,
+            "y": 1200.0,
+            "scaleX": 0.7,
+            "scaleY": 0.7,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "animated": false
+        },
+        {
+            "tag": "LeftArrow",
+            "image": "arrow2",
+            "x": 1000.0,
+            "y": 1200.0,
+            "scaleX": 0.7,
+            "scaleY": 0.7,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "animated": false
+        }
+    ]
+}

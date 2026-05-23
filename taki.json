@@ -1,0 +1,472 @@
+{
+    "animations": [
+        {
+            "offsets": [
+                0,
+                10
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singUP",
+            "indices": [],
+            "name": "takiup",
+            "frames": [
+                {
+                    "file": "singUP_0000.png"
+                },
+                {
+                    "file": "singUP_0001.png"
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -3,
+                    "frameY": -5
+                },
+                {
+                    "file": "singUP_0003.png",
+                    "frameX": -3,
+                    "frameY": -5
+                },
+                {
+                    "file": "singUP_0003.png",
+                    "frameX": -3,
+                    "frameY": -5
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -3,
+                    "frameY": -5
+                },
+                {
+                    "file": "singUP_0003.png",
+                    "frameX": -3,
+                    "frameY": -5
+                },
+                {
+                    "file": "singUP_0003.png",
+                    "frameX": -3,
+                    "frameY": -5
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -3,
+                    "frameY": -5
+                },
+                {
+                    "file": "singUP_0003.png",
+                    "frameX": -3,
+                    "frameY": -5
+                },
+                {
+                    "file": "singUP_0003.png",
+                    "frameX": -3,
+                    "frameY": -5
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -3,
+                    "frameY": -5
+                },
+                {
+                    "file": "singUP_0003.png",
+                    "frameX": -3,
+                    "frameY": -5
+                },
+                {
+                    "file": "singUP_0003.png",
+                    "frameX": -3,
+                    "frameY": -5
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -3,
+                    "frameY": -5
+                },
+                {
+                    "file": "singUP_0003.png",
+                    "frameX": -3,
+                    "frameY": -5
+                },
+                {
+                    "file": "singUP_0003.png",
+                    "frameX": -3,
+                    "frameY": -5
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -3,
+                    "frameY": -5
+                },
+                {
+                    "file": "singUP_0003.png",
+                    "frameX": -3,
+                    "frameY": -5
+                },
+                {
+                    "file": "singUP_0003.png",
+                    "frameX": -3,
+                    "frameY": -5
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -3,
+                    "frameY": -5
+                },
+                {
+                    "file": "singUP_0003.png",
+                    "frameX": -3,
+                    "frameY": -5
+                }
+            ]
+        },
+        {
+            "offsets": [
+                10,
+                -20
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singLEFT",
+            "indices": [],
+            "name": "takileft",
+            "frames": [
+                {
+                    "file": "singLEFT_0000.png",
+                    "frameX": 0,
+                    "frameY": -1
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "frameX": 0,
+                    "frameY": -1
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": -6,
+                    "frameY": 0
+                },
+                {
+                    "file": "singLEFT_0003.png",
+                    "frameX": -6,
+                    "frameY": 0
+                },
+                {
+                    "file": "singLEFT_0004.png",
+                    "frameX": -5,
+                    "frameY": 0
+                },
+                {
+                    "file": "singLEFT_0005.png",
+                    "frameX": -5,
+                    "frameY": 0
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": -6,
+                    "frameY": 0
+                },
+                {
+                    "file": "singLEFT_0003.png",
+                    "frameX": -6,
+                    "frameY": 0
+                },
+                {
+                    "file": "singLEFT_0006.png",
+                    "frameX": -5,
+                    "frameY": 0
+                },
+                {
+                    "file": "singLEFT_0007.png",
+                    "frameX": -5,
+                    "frameY": 0
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": -6,
+                    "frameY": 0
+                },
+                {
+                    "file": "singLEFT_0003.png",
+                    "frameX": -6,
+                    "frameY": 0
+                }
+            ]
+        },
+        {
+            "offsets": [
+                -10,
+                -10
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singRIGHT",
+            "indices": [],
+            "name": "takiright",
+            "frames": [
+                {
+                    "file": "singRIGHT_0000.png"
+                },
+                {
+                    "file": "singRIGHT_0001.png"
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -27,
+                    "frameY": -3
+                },
+                {
+                    "file": "singRIGHT_0003.png",
+                    "frameX": -27,
+                    "frameY": -3
+                },
+                {
+                    "file": "singRIGHT_0004.png",
+                    "frameX": -27,
+                    "frameY": -3
+                },
+                {
+                    "file": "singRIGHT_0004.png",
+                    "frameX": -27,
+                    "frameY": -3
+                },
+                {
+                    "file": "singRIGHT_0003.png",
+                    "frameX": -27,
+                    "frameY": -3
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -27,
+                    "frameY": -3
+                },
+                {
+                    "file": "singRIGHT_0005.png",
+                    "frameX": -27,
+                    "frameY": -3
+                },
+                {
+                    "file": "singRIGHT_0006.png",
+                    "frameX": -27,
+                    "frameY": -3
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -27,
+                    "frameY": -3
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -27,
+                    "frameY": -3
+                },
+                {
+                    "file": "singRIGHT_0007.png",
+                    "frameX": -27,
+                    "frameY": -3
+                },
+                {
+                    "file": "singRIGHT_0008.png",
+                    "frameX": -27,
+                    "frameY": -3
+                }
+            ]
+        },
+        {
+            "offsets": [
+                0,
+                -220
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singDOWN",
+            "indices": [],
+            "name": "takidown",
+            "frames": [
+                {
+                    "file": "singDOWN_0000.png",
+                    "frameX": -4,
+                    "frameY": -15
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameX": -4,
+                    "frameY": -15
+                },
+                {
+                    "file": "singDOWN_0002.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0002.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                },
+                {
+                    "file": "singDOWN_0002.png"
+                },
+                {
+                    "file": "singDOWN_0003.png"
+                }
+            ]
+        },
+        {
+            "offsets": [
+                0,
+                0
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "danceLeft",
+            "indices": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8
+            ],
+            "name": "takiidle",
+            "frames": [
+                {
+                    "file": "danceLeft_0000.png",
+                    "frameX": -20,
+                    "frameY": -2
+                },
+                {
+                    "file": "danceLeft_0001.png",
+                    "frameX": -24,
+                    "frameY": -2
+                },
+                {
+                    "file": "danceLeft_0002.png",
+                    "frameX": -18,
+                    "frameY": 0
+                },
+                {
+                    "file": "danceLeft_0003.png",
+                    "frameX": -22,
+                    "frameY": 0
+                },
+                {
+                    "file": "danceLeft_0003.png",
+                    "frameX": -22,
+                    "frameY": 0
+                },
+                {
+                    "file": "danceLeft_0004.png",
+                    "frameX": -19,
+                    "frameY": -1
+                },
+                {
+                    "file": "danceLeft_0005.png",
+                    "frameX": -23,
+                    "frameY": -1
+                },
+                {
+                    "file": "danceLeft_0006.png",
+                    "frameX": -8,
+                    "frameY": -4
+                },
+                {
+                    "file": "danceLeft_0007.png",
+                    "frameX": -12,
+                    "frameY": -4
+                },
+                {
+                    "file": "danceLeft_0008.png",
+                    "frameX": -7,
+                    "frameY": -2
+                },
+                {
+                    "file": "danceLeft_0009.png",
+                    "frameX": -11,
+                    "frameY": -2
+                },
+                {
+                    "file": "danceLeft_0010.png"
+                },
+                {
+                    "file": "danceLeft_0010.png"
+                },
+                {
+                    "file": "danceLeft_0011.png",
+                    "frameX": -13,
+                    "frameY": -2
+                },
+                {
+                    "file": "danceLeft_0012.png",
+                    "frameX": -13,
+                    "frameY": -2
+                },
+                {
+                    "file": "danceLeft_0011.png",
+                    "frameX": -13,
+                    "frameY": -2
+                },
+                {
+                    "file": "danceLeft_0013.png",
+                    "frameX": -22,
+                    "frameY": -7
+                },
+                {
+                    "file": "danceLeft_0013.png",
+                    "frameX": -22,
+                    "frameY": -7
+                }
+            ]
+        },
+        {
+            "offsets": [
+                0,
+                0
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "danceRight",
+            "indices": [
+                9,
+                10,
+                11,
+                12,
+                13,
+                14,
+                15,
+                16,
+                17
+            ],
+            "name": "takiidle",
+            "frames": []
+        }
+    ],
+    "no_antialiasing": false,
+    "image": "characters/taki_assets",
+    "position": [
+        -60,
+        -160
+    ],
+    "healthicon": "taki",
+    "flip_x": false,
+    "healthbar_colors": [
+        255,
+        80,
+        130
+    ],
+    "camera_position": [
+        -120,
+        -30
+    ],
+    "sing_duration": 4,
+    "scale": 1.3
+}

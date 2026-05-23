@@ -1,0 +1,31 @@
+{
+    "stage_name": "churchDemon",
+    "zoom": 0.6,
+    "positions": {
+        "boyfriend": [
+            905,
+            95
+        ],
+        "girlfriend": [
+            275,
+            -95
+        ],
+        "opponent": [
+            -85,
+            -450
+        ]
+    },
+    "sprites": [
+        {
+            "tag": "churchDemon",
+            "image": "church3/base",
+            "x": -550.0,
+            "y": -900.0,
+            "scaleX": 1.2,
+            "scaleY": 1.2,
+            "scrollX": 1.0,
+            "scrollY": 1.0,
+            "animated": false
+        }
+    ]
+}

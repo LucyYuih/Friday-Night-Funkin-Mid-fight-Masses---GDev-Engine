@@ -1,0 +1,115 @@
+{
+    "stage_name": "SarStage3",
+    "zoom": 0.78,
+    "positions": {
+        "boyfriend": [
+            800,
+            220
+        ],
+        "girlfriend": [
+            500,
+            50
+        ],
+        "opponent": [
+            -130,
+            -600
+        ]
+    },
+    "sprites": [
+        {
+            "tag": "BG",
+            "image": "BG/DevilStage",
+            "x": -420.0,
+            "y": -600.0,
+            "scaleX": 1.1,
+            "scaleY": 1.1,
+            "scrollX": 0.9,
+            "scrollY": 0.9,
+            "animated": false
+        },
+        {
+            "tag": "animated",
+            "image": "Circle",
+            "x": -420.0,
+            "y": -580.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.9,
+            "scrollY": 0.9,
+            "animated": true,
+            "frames": [
+                {
+                    "image": "stages/Circle/circle0000_0000.png",
+                    "tX": -98,
+                    "tY": -77
+                },
+                {
+                    "image": "stages/Circle/circle0001_0001.png",
+                    "tX": -98,
+                    "tY": -77
+                },
+                {
+                    "image": "stages/Circle/circle0002_0002.png",
+                    "tX": -90,
+                    "tY": -72
+                },
+                {
+                    "image": "stages/Circle/circle0003_0003.png",
+                    "tX": -90,
+                    "tY": -72
+                },
+                {
+                    "image": "stages/Circle/circle0004_0004.png",
+                    "tX": -81,
+                    "tY": -65
+                },
+                {
+                    "image": "stages/Circle/circle0005_0005.png",
+                    "tX": -81,
+                    "tY": -65
+                },
+                {
+                    "image": "stages/Circle/circle0006_0006.png",
+                    "tX": -72,
+                    "tY": -58
+                },
+                {
+                    "image": "stages/Circle/circle0007_0007.png",
+                    "tX": -72,
+                    "tY": -58
+                },
+                {
+                    "image": "stages/Circle/circle0008_0008.png",
+                    "tX": -64,
+                    "tY": -50
+                },
+                {
+                    "image": "stages/Circle/circle0009_0009.png",
+                    "tX": 0,
+                    "tY": 0
+                },
+                {
+                    "image": "stages/Circle/circle0010_0010.png",
+                    "tX": 0,
+                    "tY": 0
+                },
+                {
+                    "image": "stages/Circle/circle0011_0011.png",
+                    "tX": -20,
+                    "tY": -16
+                }
+            ]
+        },
+        {
+            "tag": "light2",
+            "image": "light2",
+            "x": -420.0,
+            "y": -600.0,
+            "scaleX": 1.1,
+            "scaleY": 1.1,
+            "scrollX": 0.9,
+            "scrollY": 0.9,
+            "animated": false
+        }
+    ]
+}

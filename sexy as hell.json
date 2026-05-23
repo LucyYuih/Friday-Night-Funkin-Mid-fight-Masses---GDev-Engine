@@ -1,0 +1,479 @@
+{
+    "animations": [
+        {
+            "loop": false,
+            "offsets": [
+                49,
+                74
+            ],
+            "anim": "idle",
+            "fps": 24,
+            "name": "Devilidle",
+            "indices": [],
+            "frames": [
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -160,
+                    "frameY": -150
+                },
+                {
+                    "file": "idle_0001.png",
+                    "frameX": -166,
+                    "frameY": -156
+                },
+                {
+                    "file": "idle_0002.png",
+                    "frameX": -173,
+                    "frameY": -162
+                },
+                {
+                    "file": "idle_0003.png",
+                    "frameX": -179,
+                    "frameY": -169
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": -185,
+                    "frameY": -175
+                },
+                {
+                    "file": "idle_0005.png",
+                    "frameX": -192,
+                    "frameY": -182
+                },
+                {
+                    "file": "idle_0006.png",
+                    "frameX": -198,
+                    "frameY": -189
+                },
+                {
+                    "file": "idle_0007.png",
+                    "frameX": -205,
+                    "frameY": -197
+                },
+                {
+                    "file": "idle_0008.png",
+                    "frameX": -211,
+                    "frameY": -204
+                },
+                {
+                    "file": "idle_0009.png",
+                    "frameX": -178,
+                    "frameY": -173
+                },
+                {
+                    "file": "idle_0010.png",
+                    "frameX": -145,
+                    "frameY": -142
+                },
+                {
+                    "file": "idle_0011.png",
+                    "frameX": -114,
+                    "frameY": -111
+                },
+                {
+                    "file": "idle_0012.png",
+                    "frameX": -84,
+                    "frameY": -82
+                },
+                {
+                    "file": "idle_0013.png",
+                    "frameX": -55,
+                    "frameY": -54
+                },
+                {
+                    "file": "idle_0014.png",
+                    "frameX": -27,
+                    "frameY": -27
+                },
+                {
+                    "file": "idle_0015.png"
+                },
+                {
+                    "file": "idle_0016.png",
+                    "frameX": -23,
+                    "frameY": -23
+                },
+                {
+                    "file": "idle_0017.png",
+                    "frameX": -47,
+                    "frameY": -47
+                },
+                {
+                    "file": "idle_0018.png",
+                    "frameX": -73,
+                    "frameY": -72
+                },
+                {
+                    "file": "idle_0019.png",
+                    "frameX": -99,
+                    "frameY": -97
+                },
+                {
+                    "file": "idle_0020.png",
+                    "frameX": -125,
+                    "frameY": -123
+                },
+                {
+                    "file": "idle_0021.png",
+                    "frameX": -153,
+                    "frameY": -149
+                },
+                {
+                    "file": "idle_0022.png",
+                    "frameX": -182,
+                    "frameY": -177
+                },
+                {
+                    "file": "idle_0008.png",
+                    "frameX": -211,
+                    "frameY": -204
+                },
+                {
+                    "file": "idle_0023.png",
+                    "frameX": -201,
+                    "frameY": -192
+                },
+                {
+                    "file": "idle_0024.png",
+                    "frameX": -191,
+                    "frameY": -181
+                },
+                {
+                    "file": "idle_0025.png",
+                    "frameX": -180,
+                    "frameY": -170
+                },
+                {
+                    "file": "idle_0026.png",
+                    "frameX": -170,
+                    "frameY": -160
+                },
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -160,
+                    "frameY": -150
+                }
+            ]
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -45,
+                -125
+            ],
+            "anim": "singDOWN",
+            "fps": 24,
+            "name": "DevilDOWN",
+            "indices": [],
+            "frames": [
+                {
+                    "file": "singDOWN_0000.png"
+                },
+                {
+                    "file": "singDOWN_0000.png"
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameX": -26,
+                    "frameY": -27
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameX": -26,
+                    "frameY": -27
+                },
+                {
+                    "file": "singDOWN_0002.png",
+                    "frameX": -36,
+                    "frameY": -21
+                },
+                {
+                    "file": "singDOWN_0002.png",
+                    "frameX": -36,
+                    "frameY": -21
+                },
+                {
+                    "file": "singDOWN_0002.png",
+                    "frameX": -36,
+                    "frameY": -21
+                },
+                {
+                    "file": "singDOWN_0002.png",
+                    "frameX": -36,
+                    "frameY": -21
+                },
+                {
+                    "file": "singDOWN_0002.png",
+                    "frameX": -36,
+                    "frameY": -21
+                },
+                {
+                    "file": "singDOWN_0002.png",
+                    "frameX": -36,
+                    "frameY": -21
+                },
+                {
+                    "file": "singDOWN_0002.png",
+                    "frameX": -36,
+                    "frameY": -21
+                },
+                {
+                    "file": "singDOWN_0002.png",
+                    "frameX": -36,
+                    "frameY": -21
+                },
+                {
+                    "file": "singDOWN_0002.png",
+                    "frameX": -36,
+                    "frameY": -21
+                },
+                {
+                    "file": "singDOWN_0002.png",
+                    "frameX": -36,
+                    "frameY": -21
+                }
+            ]
+        },
+        {
+            "loop": false,
+            "offsets": [
+                109,
+                12
+            ],
+            "anim": "singLEFT",
+            "fps": 24,
+            "name": "DevilLeft",
+            "indices": [],
+            "frames": [
+                {
+                    "file": "singLEFT_0000.png",
+                    "frameX": -164,
+                    "frameY": -72
+                },
+                {
+                    "file": "singLEFT_0000.png",
+                    "frameX": -164,
+                    "frameY": -72
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "frameX": -111,
+                    "frameY": -40
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "frameX": -111,
+                    "frameY": -40
+                },
+                {
+                    "file": "singLEFT_0002.png"
+                },
+                {
+                    "file": "singLEFT_0002.png"
+                },
+                {
+                    "file": "singLEFT_0002.png"
+                },
+                {
+                    "file": "singLEFT_0002.png"
+                },
+                {
+                    "file": "singLEFT_0002.png"
+                },
+                {
+                    "file": "singLEFT_0002.png"
+                },
+                {
+                    "file": "singLEFT_0002.png"
+                },
+                {
+                    "file": "singLEFT_0002.png"
+                },
+                {
+                    "file": "singLEFT_0002.png"
+                },
+                {
+                    "file": "singLEFT_0002.png"
+                }
+            ]
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -142,
+                -20
+            ],
+            "anim": "singRIGHT",
+            "fps": 24,
+            "name": "DevilRight",
+            "indices": [],
+            "frames": [
+                {
+                    "file": "singRIGHT_0000.png"
+                },
+                {
+                    "file": "singRIGHT_0000.png"
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": -31,
+                    "frameY": -25
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": -31,
+                    "frameY": -25
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": -31,
+                    "frameY": -25
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": -31,
+                    "frameY": -25
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": -31,
+                    "frameY": -25
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": -31,
+                    "frameY": -25
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": -31,
+                    "frameY": -25
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": -31,
+                    "frameY": -25
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": -31,
+                    "frameY": -25
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": -31,
+                    "frameY": -25
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": -31,
+                    "frameY": -25
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": -31,
+                    "frameY": -25
+                }
+            ]
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -3,
+                21
+            ],
+            "anim": "singUP",
+            "fps": 24,
+            "name": "DevilUP",
+            "indices": [],
+            "frames": [
+                {
+                    "file": "singUP_0000.png"
+                },
+                {
+                    "file": "singUP_0000.png"
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -42,
+                    "frameY": -29
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -42,
+                    "frameY": -29
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -63,
+                    "frameY": -57
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -63,
+                    "frameY": -57
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -63,
+                    "frameY": -57
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -63,
+                    "frameY": -57
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -63,
+                    "frameY": -57
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -63,
+                    "frameY": -57
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -63,
+                    "frameY": -57
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -63,
+                    "frameY": -57
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -63,
+                    "frameY": -57
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -63,
+                    "frameY": -57
+                }
+            ]
+        }
+    ],
+    "no_antialiasing": false,
+    "image": "characters/sexy as hell",
+    "position": [
+        -250,
+        -300
+    ],
+    "healthicon": "icondevil",
+    "flip_x": false,
+    "healthbar_colors": [
+        155,
+        0,
+        72
+    ],
+    "camera_position": [
+        260,
+        190
+    ],
+    "sing_duration": 6.1,
+    "scale": 0.8
+}

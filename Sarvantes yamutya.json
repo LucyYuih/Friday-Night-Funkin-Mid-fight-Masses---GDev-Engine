@@ -1,0 +1,142 @@
+{
+    "animations": [
+        {
+            "offsets": [
+                -27,
+                121
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "firstDeath",
+            "indices": [],
+            "name": "death",
+            "frames": [
+                {
+                    "file": "firstDeath_0000.png"
+                },
+                {
+                    "file": "firstDeath_0000.png"
+                },
+                {
+                    "file": "firstDeath_0000.png"
+                },
+                {
+                    "file": "firstDeath_0000.png"
+                },
+                {
+                    "file": "firstDeath_0000.png"
+                },
+                {
+                    "file": "firstDeath_0000.png"
+                },
+                {
+                    "file": "firstDeath_0000.png"
+                },
+                {
+                    "file": "firstDeath_0000.png"
+                },
+                {
+                    "file": "firstDeath_0000.png"
+                },
+                {
+                    "file": "firstDeath_0000.png"
+                },
+                {
+                    "file": "firstDeath_0000.png"
+                },
+                {
+                    "file": "firstDeath_0000.png"
+                },
+                {
+                    "file": "firstDeath_0000.png"
+                },
+                {
+                    "file": "firstDeath_0000.png"
+                },
+                {
+                    "file": "firstDeath_0000.png"
+                },
+                {
+                    "file": "firstDeath_0000.png"
+                },
+                {
+                    "file": "firstDeath_0000.png"
+                },
+                {
+                    "file": "firstDeath_0000.png"
+                },
+                {
+                    "file": "firstDeath_0000.png"
+                },
+                {
+                    "file": "firstDeath_0000.png"
+                },
+                {
+                    "file": "firstDeath_0000.png"
+                },
+                {
+                    "file": "firstDeath_0000.png"
+                },
+                {
+                    "file": "firstDeath_0000.png"
+                },
+                {
+                    "file": "firstDeath_0000.png"
+                },
+                {
+                    "file": "firstDeath_0000.png"
+                }
+            ]
+        },
+        {
+            "offsets": [
+                -27,
+                121
+            ],
+            "loop": true,
+            "fps": 24,
+            "anim": "deathLoop",
+            "indices": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5
+            ],
+            "name": "death",
+            "frames": []
+        },
+        {
+            "offsets": [
+                -27,
+                121
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "deathConfirm",
+            "indices": [],
+            "name": "death",
+            "frames": []
+        }
+    ],
+    "no_antialiasing": false,
+    "image": "characters/Sarvantes yamutya",
+    "position": [
+        -90,
+        480
+    ],
+    "healthicon": "iconsar",
+    "flip_x": true,
+    "healthbar_colors": [
+        212,
+        100,
+        200
+    ],
+    "camera_position": [
+        0,
+        0
+    ],
+    "sing_duration": 4,
+    "scale": 0.7
+}

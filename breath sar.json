@@ -1,0 +1,393 @@
+{
+    "animations": [
+        {
+            "offsets": [
+                0,
+                0
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "idle",
+            "indices": [],
+            "name": "Tired idle",
+            "frames": [
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -36,
+                    "frameY": -17
+                },
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -36,
+                    "frameY": -17
+                },
+                {
+                    "file": "idle_0001.png",
+                    "frameX": -11,
+                    "frameY": -12
+                },
+                {
+                    "file": "idle_0001.png",
+                    "frameX": -11,
+                    "frameY": -12
+                },
+                {
+                    "file": "idle_0002.png",
+                    "frameX": -2,
+                    "frameY": -6
+                },
+                {
+                    "file": "idle_0002.png",
+                    "frameX": -2,
+                    "frameY": -6
+                },
+                {
+                    "file": "idle_0003.png"
+                },
+                {
+                    "file": "idle_0003.png"
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": -12,
+                    "frameY": -6
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": -12,
+                    "frameY": -6
+                },
+                {
+                    "file": "idle_0005.png",
+                    "frameX": -24,
+                    "frameY": -11
+                },
+                {
+                    "file": "idle_0005.png",
+                    "frameX": -24,
+                    "frameY": -11
+                },
+                {
+                    "file": "idle_0006.png",
+                    "frameX": -31,
+                    "frameY": -17
+                }
+            ]
+        },
+        {
+            "offsets": [
+                30,
+                -15
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singLEFT",
+            "indices": [],
+            "name": "Tired Left",
+            "frames": [
+                {
+                    "file": "singLEFT_0000.png"
+                },
+                {
+                    "file": "singLEFT_0000.png"
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "frameX": -9,
+                    "frameY": -9
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "frameX": -9,
+                    "frameY": -9
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": -19,
+                    "frameY": -15
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": -19,
+                    "frameY": -15
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": -19,
+                    "frameY": -15
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": -19,
+                    "frameY": -15
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": -19,
+                    "frameY": -15
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": -19,
+                    "frameY": -15
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": -19,
+                    "frameY": -15
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": -19,
+                    "frameY": -15
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": -19,
+                    "frameY": -15
+                }
+            ]
+        },
+        {
+            "offsets": [
+                29,
+                0
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singDOWN",
+            "indices": [],
+            "name": "Tired DOWN",
+            "frames": [
+                {
+                    "file": "singDOWN_0000.png"
+                },
+                {
+                    "file": "singDOWN_0000.png"
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameX": -6,
+                    "frameY": -5
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameX": -6,
+                    "frameY": -5
+                },
+                {
+                    "file": "singDOWN_0002.png",
+                    "frameX": -13,
+                    "frameY": -9
+                },
+                {
+                    "file": "singDOWN_0002.png",
+                    "frameX": -13,
+                    "frameY": -9
+                },
+                {
+                    "file": "singDOWN_0002.png",
+                    "frameX": -13,
+                    "frameY": -9
+                },
+                {
+                    "file": "singDOWN_0002.png",
+                    "frameX": -13,
+                    "frameY": -9
+                },
+                {
+                    "file": "singDOWN_0002.png",
+                    "frameX": -13,
+                    "frameY": -9
+                },
+                {
+                    "file": "singDOWN_0002.png",
+                    "frameX": -13,
+                    "frameY": -9
+                },
+                {
+                    "file": "singDOWN_0002.png",
+                    "frameX": -13,
+                    "frameY": -9
+                },
+                {
+                    "file": "singDOWN_0002.png",
+                    "frameX": -13,
+                    "frameY": -9
+                },
+                {
+                    "file": "singDOWN_0002.png",
+                    "frameX": -13,
+                    "frameY": -9
+                }
+            ]
+        },
+        {
+            "offsets": [
+                12,
+                -15
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singUP",
+            "indices": [],
+            "name": "Tired UP",
+            "frames": [
+                {
+                    "file": "singUP_0000.png"
+                },
+                {
+                    "file": "singUP_0000.png"
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -6,
+                    "frameY": -3
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -6,
+                    "frameY": -3
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -14,
+                    "frameY": -6
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -14,
+                    "frameY": -6
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -14,
+                    "frameY": -6
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -14,
+                    "frameY": -6
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -14,
+                    "frameY": -6
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -14,
+                    "frameY": -6
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -14,
+                    "frameY": -6
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -14,
+                    "frameY": -6
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -14,
+                    "frameY": -6
+                }
+            ]
+        },
+        {
+            "offsets": [
+                -88,
+                -16
+            ],
+            "loop": false,
+            "fps": 24,
+            "anim": "singRIGHT",
+            "indices": [],
+            "name": "Tired Right",
+            "frames": [
+                {
+                    "file": "singRIGHT_0000.png"
+                },
+                {
+                    "file": "singRIGHT_0000.png"
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": -19,
+                    "frameY": -12
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": -19,
+                    "frameY": -12
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": -19,
+                    "frameY": -12
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": -19,
+                    "frameY": -12
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": -19,
+                    "frameY": -12
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": -19,
+                    "frameY": -12
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": -19,
+                    "frameY": -12
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": -19,
+                    "frameY": -12
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": -19,
+                    "frameY": -12
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": -19,
+                    "frameY": -12
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": -19,
+                    "frameY": -12
+                }
+            ]
+        }
+    ],
+    "no_antialiasing": false,
+    "image": "characters/breath sar1",
+    "position": [
+        10,
+        -140
+    ],
+    "healthicon": "iconsar",
+    "flip_x": false,
+    "healthbar_colors": [
+        212,
+        100,
+        180
+    ],
+    "camera_position": [
+        170,
+        150
+    ],
+    "sing_duration": 6.1,
+    "scale": 0.9
+}

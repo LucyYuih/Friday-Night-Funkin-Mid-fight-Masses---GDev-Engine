@@ -1,0 +1,178 @@
+{
+    "animations": [
+        {
+            "loop": false,
+            "offsets": [
+                -319,
+                -80
+            ],
+            "anim": "idle",
+            "fps": 14,
+            "name": "rasa idle",
+            "indices": [],
+            "frames": [
+                {
+                    "file": "idle_0000.png",
+                    "frameX": -50,
+                    "frameY": -211
+                },
+                {
+                    "file": "idle_0001.png",
+                    "frameX": -50,
+                    "frameY": -229
+                },
+                {
+                    "file": "idle_0002.png",
+                    "frameX": -50,
+                    "frameY": -229
+                },
+                {
+                    "file": "idle_0003.png",
+                    "frameX": -50,
+                    "frameY": -227
+                },
+                {
+                    "file": "idle_0004.png",
+                    "frameX": -50,
+                    "frameY": -211
+                },
+                {
+                    "file": "idle_0005.png",
+                    "frameX": -50,
+                    "frameY": -211
+                }
+            ]
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -361,
+                -83
+            ],
+            "anim": "singLEFT",
+            "fps": 14,
+            "name": "rasa left",
+            "indices": [],
+            "frames": [
+                {
+                    "file": "singLEFT_0000.png",
+                    "frameX": -3,
+                    "frameY": -227
+                },
+                {
+                    "file": "singLEFT_0001.png",
+                    "frameX": -14,
+                    "frameY": -229
+                },
+                {
+                    "file": "singLEFT_0002.png",
+                    "frameX": -38,
+                    "frameY": -229
+                }
+            ]
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -362,
+                -83
+            ],
+            "anim": "singDOWN",
+            "fps": 14,
+            "name": "rasa down",
+            "indices": [],
+            "frames": [
+                {
+                    "file": "singDOWN_0000.png",
+                    "frameX": -196,
+                    "frameY": -232
+                },
+                {
+                    "file": "singDOWN_0001.png",
+                    "frameX": -201,
+                    "frameY": -268
+                },
+                {
+                    "file": "singDOWN_0002.png",
+                    "frameX": -209,
+                    "frameY": -295
+                }
+            ]
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -326,
+                -82
+            ],
+            "anim": "singUP",
+            "fps": 14,
+            "name": "rasa up",
+            "indices": [],
+            "frames": [
+                {
+                    "file": "singUP_0000.png",
+                    "frameX": -205,
+                    "frameY": -39
+                },
+                {
+                    "file": "singUP_0001.png",
+                    "frameX": -207,
+                    "frameY": -155
+                },
+                {
+                    "file": "singUP_0002.png",
+                    "frameX": -205,
+                    "frameY": -157
+                }
+            ]
+        },
+        {
+            "loop": false,
+            "offsets": [
+                -363,
+                -82
+            ],
+            "anim": "singRIGHT",
+            "fps": 14,
+            "name": "rasa right",
+            "indices": [],
+            "frames": [
+                {
+                    "file": "singRIGHT_0000.png",
+                    "frameX": -58,
+                    "frameY": -189
+                },
+                {
+                    "file": "singRIGHT_0001.png",
+                    "frameX": -53,
+                    "frameY": -194
+                },
+                {
+                    "file": "singRIGHT_0002.png",
+                    "frameX": -61,
+                    "frameY": -192
+                }
+            ]
+        }
+    ],
+    "no_antialiasing": false,
+    "image": "characters/rasa",
+    "position": [
+        -700,
+        -570
+    ],
+    "healthicon": "rasazy",
+    "flip_x": false,
+    "healthbar_colors": [
+        140,
+        128,
+        140
+    ],
+    "camera_position": [
+        740,
+        650
+    ],
+    "sing_duration": 6.1,
+    "scale": 0.35
+}

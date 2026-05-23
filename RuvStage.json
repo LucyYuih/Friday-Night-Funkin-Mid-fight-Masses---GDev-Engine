@@ -1,0 +1,31 @@
+{
+    "stage_name": "RuvStage",
+    "zoom": 0.75,
+    "positions": {
+        "boyfriend": [
+            580,
+            220
+        ],
+        "girlfriend": [
+            300,
+            50
+        ],
+        "opponent": [
+            -90,
+            180
+        ]
+    },
+    "sprites": [
+        {
+            "tag": "BG",
+            "image": "BG/RuvStage",
+            "x": -400.0,
+            "y": -600.0,
+            "scaleX": 1.0,
+            "scaleY": 1.0,
+            "scrollX": 0.9,
+            "scrollY": 0.9,
+            "animated": false
+        }
+    ]
+}
