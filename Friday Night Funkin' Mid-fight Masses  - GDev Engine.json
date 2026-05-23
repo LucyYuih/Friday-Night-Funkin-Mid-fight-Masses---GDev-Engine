@@ -1,7 +1,7 @@
 {
   "firstLayout": "Menu",
   "gdVersion": {
-    "build": 266,
+    "build": 269,
     "major": 5,
     "minor": 6,
     "revision": 0
@@ -18,6 +18,7 @@
     "scaleMode": "linear",
     "sizeOnStartupMode": "",
     "templateSlug": "",
+    "useDeprecatedZeroAsDefaultStringVariable": true,
     "version": "0.1.5a",
     "name": "Friday Night Funkin' Mid-fight Masses  - GDev Engine",
     "description": "",
@@ -88549,8 +88550,9 @@
           "assetStoreId": "",
           "name": "STAGE",
           "persistentUuid": "3cc1fec8-e3be-4554-bee0-c19c23340089",
+          "preScale": 10,
           "type": "Sprite",
-          "updateIfNotVisible": false,
+          "updateIfNotVisible": true,
           "variables": [],
           "effects": [],
           "behaviors": [
@@ -88791,46 +88793,6 @@
                     "=",
                     "2"
                   ]
-                },
-                {
-                  "type": {
-                    "value": "ModVarScene"
-                  },
-                  "parameters": [
-                    "BFX",
-                    "=",
-                    "800"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "ModVarScene"
-                  },
-                  "parameters": [
-                    "BFY",
-                    "=",
-                    "BF.Y()"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "ModVarScene"
-                  },
-                  "parameters": [
-                    "OPPX",
-                    "=",
-                    "556"
-                  ]
-                },
-                {
-                  "type": {
-                    "value": "ModVarScene"
-                  },
-                  "parameters": [
-                    "OPPY",
-                    "=",
-                    "Sarvente2.Y()*3"
-                  ]
                 }
               ]
             },
@@ -88924,6 +88886,16 @@
                         "value": "Wait"
                       },
                       "parameters": [
+                        "0.2"
+                      ]
+                    },
+                    {
+                      "type": {
+                        "value": "SetNumberVariable"
+                      },
+                      "parameters": [
+                        "CameraSection",
+                        "=",
                         "1"
                       ]
                     }
@@ -89155,6 +89127,7 @@
           "parameters": []
         },
         {
+          "disabled": true,
           "type": "BuiltinCommonInstructions::Standard",
           "conditions": [],
           "actions": [
@@ -89165,7 +89138,7 @@
               "parameters": [
                 "Statistics",
                 "=",
-                "ChartMetadata[5]+ToString(SceneInstancesCount(STAGE))"
+                "ChartMetadata[5]+CameraSection"
               ]
             }
           ]
@@ -89199,24 +89172,7 @@
               "width": 0
             }
           ],
-          "effects": [
-            {
-              "effectType": "Adjustment",
-              "name": "Effect",
-              "doubleParameters": {
-                "alpha": 1,
-                "blue": 1,
-                "brightness": 0.8,
-                "contrast": 1,
-                "gamma": 1,
-                "green": 1,
-                "red": 1,
-                "saturation": 1
-              },
-              "stringParameters": {},
-              "booleanParameters": {}
-            }
-          ]
+          "effects": []
         },
         {
           "ambientLightColorB": 200,
@@ -127412,6 +127368,52 @@
                 "\"easeOutQuad\"",
                 "1"
               ]
+            }
+          ]
+        },
+        {
+          "type": "BuiltinCommonInstructions::Standard",
+          "conditions": [],
+          "actions": [],
+          "events": [
+            {
+              "type": "BuiltinCommonInstructions::JsCode",
+              "inlineCode": [
+                "// =========================================================================",
+                "// FNF CAMERA MANAGER (Auto-Zoom e Proporção Dinâmica)",
+                "// =========================================================================",
+                "",
+                "// 1. Puxa o zoom oficial do Stage que o nosso script guardou na memória",
+                "const vars = runtimeScene.getGame().getVariables();",
+                "let stageZoom = vars.has(\"Stage_Zoom\") ? vars.get(\"Stage_Zoom\").getAsNumber() : 1.0;",
+                "if (stageZoom === 0) stageZoom = 1.0; // Prevenção contra divisões por zero",
+                "",
+                "// 2. Lê a resolução dinâmica atual da GDevelop (caso a janela seja redimensionada)",
+                "const gameW = runtimeScene.getGame().getGameResolutionWidth();",
+                "const gameH = runtimeScene.getGame().getGameResolutionHeight();",
+                "",
+                "// 3. A Matemática de Proporção da Psych Engine:",
+                "// O FNF foi programado estritamente para 1280x720. ",
+                "// Comparamos a sua tela atual com a resolução nativa do FNF.",
+                "const fnfBaseW = 1280;",
+                "const fnfBaseH = 720;",
+                "",
+                "// Se o seu jogo estiver rodando a 1920x1080, o scaleFactor será 1.5.",
+                "// Isso compensa o \"afastamento\" natural da GDevelop!",
+                "const scaleFactor = Math.max(gameW / fnfBaseW, gameH / fnfBaseH);",
+                "",
+                "// Algumas versões da Psych Engine têm um leve zoom-in extra nativo na batalha",
+                "const psychEngineShift = 1.05; ",
+                "",
+                "// Calcula o zoom milimetricamente perfeito",
+                "const finalZoom = scaleFactor * stageZoom * psychEngineShift;",
+                "",
+                "// 4. Aplica o zoom em tempo real na camada Base",
+                "runtimeScene.getLayer(\"Base layer\").setCameraZoom(finalZoom);"
+              ],
+              "parameterObjects": "",
+              "useStrict": true,
+              "eventsSheetExpanded": false
             }
           ]
         },
@@ -190980,7 +190982,6 @@
                     "    ",
                     "    let richAnim = {};",
                     "    ",
-                    "    // 🕵️ AUTO-DETECT: Descobre sozinho quem é o personagem",
                     "    let charSide = \"\";",
                     "    if (obj.getVariables().has(\"Side\")) {",
                     "        charSide = obj.getVariables().get(\"Side\").getAsString().toUpperCase().trim();",
@@ -191017,6 +191018,11 @@
                     "    obj._charPosX = parseFloat(pos[0]) || 0;",
                     "    obj._charPosY = parseFloat(pos[1]) || 0;",
                     "",
+                    "    // 🎥 LEITURA DA CÂMERA DO JSON",
+                    "    let camPos = data.camera_position || [0, 0];",
+                    "    obj._camOffsetX = parseFloat(camPos[0]) || 0;",
+                    "    obj._camOffsetY = parseFloat(camPos[1]) || 0;",
+                    "",
                     "    data.animations.forEach(anim => {",
                     "        let key = anim.anim.toLowerCase().replace(\"sing\", \"\");",
                     "        let gX = anim.offsets ? anim.offsets[0] : 0;",
@@ -191027,7 +191033,7 @@
                     "        ",
                     "        richAnim[key] = framesArr.map(fr => {",
                     "            let p = fileMap[fr.file.toLowerCase()] || \"\";",
-                    "            if (p !== \"\") PIXI.Texture.from(p); // Mantém o cache que fizemos antes!",
+                    "            if (p !== \"\") PIXI.Texture.from(p); ",
                     "            return {",
                     "                path: p,",
                     "                tX: fr.frameX || 0,",
@@ -191037,10 +191043,8 @@
                     "        });",
                     "    });",
                     "",
-                    "    // 🔪 O FATIADOR (Corrige o erro do conversor Python)",
                     "    if (richAnim[\"danceleft\"] && richAnim[\"danceleft\"].length > 15) {",
                     "        if (!richAnim[\"danceright\"] || richAnim[\"danceright\"].length === 0) {",
-                    "            // Separa exatamente ao meio (15 frames pra cada lado)",
                     "            richAnim[\"danceright\"] = richAnim[\"danceleft\"].slice(15, 30);",
                     "            richAnim[\"danceleft\"] = richAnim[\"danceleft\"].slice(0, 15);",
                     "        }",
@@ -191270,6 +191274,49 @@
                     "        ",
                     "        if (obj.getX() !== fX) obj.setX(fX);",
                     "        if (obj.getY() !== fY) obj.setY(fY);",
+                    "",
+                    "        // 🎥 MATEMÁTICA DE CÂMERA CORRIGIDA (PSYCH ENGINE)",
+                    "        if (curAnim === \"idle\" || curAnim === \"danceleft\" || curAnim === \"danceright\") {",
+                    "            ",
+                    "            // Salva o tamanho do sprite base para a câmera não flutuar",
+                    "            if (!obj._camHitboxW) {",
+                    "                obj._camHitboxW = tW;",
+                    "                obj._camHitboxH = tH;",
+                    "            }",
+                    "",
+                    "            // O SEGREDO: Calcula o Midpoint baseado apenas na Âncora + Offset nativo do Char!",
+                    "            // Sem envolver o fX ou fY (que contêm os recortes de imagem do XML)",
+                    "            let midX = obj._anchorX + charPosX + (obj._camHitboxW / 2);",
+                    "            let midY = obj._anchorY + charPosY + (obj._camHitboxH / 2);",
+                    "            ",
+                    "            let cOffsetX = obj._camOffsetX || 0;",
+                    "            let cOffsetY = obj._camOffsetY || 0;",
+                    "            ",
+                    "            let charSide = \"\";",
+                    "            if (obj.getVariables().has(\"Side\")) {",
+                    "                charSide = obj.getVariables().get(\"Side\").getAsString().toUpperCase().trim();",
+                    "            }",
+                    "            if (charSide === \"\") {",
+                    "                let n = obj.getName().toLowerCase();",
+                    "                if (n.includes(\"gf\") || n.includes(\"girlfriend\")) charSide = \"GF\";",
+                    "                else if (n.includes(\"bf\") || n.includes(\"boyfriend\")) charSide = \"BF\";",
+                    "                else charSide = \"DAD\";",
+                    "            }",
+                    "",
+                    "            let sceneVars = runtimeScene.getVariables();",
+                    "",
+                    "            // Deslocamentos globais exatos do HaxeFlixel",
+                    "            if (charSide === \"BF\") {",
+                    "                sceneVars.get(\"BFX\").setNumber(midX - 100 - cOffsetX);",
+                    "                sceneVars.get(\"BFY\").setNumber(midY - 100 + cOffsetY);",
+                    "            } else if (charSide === \"DAD\" || charSide === \"OPPONENT\") {",
+                    "                sceneVars.get(\"OPPX\").setNumber(midX + 150 + cOffsetX);",
+                    "                sceneVars.get(\"OPPY\").setNumber(midY - 100 + cOffsetY);",
+                    "            } else if (charSide === \"GF\") {",
+                    "                sceneVars.get(\"GFX\").setNumber(midX + cOffsetX);",
+                    "                sceneVars.get(\"GFY\").setNumber(midY + cOffsetY);",
+                    "            }",
+                    "        }",
                     "    }",
                     "}"
                   ],
@@ -191370,6 +191417,10 @@
                     "",
                     "const buildStage = (stageData) => {",
                     "    if (!stageData) return;",
+                    "",
+                    "    // 🔥 O ELO PERDIDO DA CÂMERA: Puxa o zoom do JSON e salva na global",
+                    "    const stageZoom = stageData.zoom !== undefined ? parseFloat(stageData.zoom) : 1.0;",
+                    "    globalVars.get(\"Stage_Zoom\").setNumber(stageZoom);",
                     "    ",
                     "    if (stageData.positions) {",
                     "        if (stageData.positions.boyfriend) {",

@@ -10,7 +10,7 @@ gdjs.evtsExt__ObjectPickingTools__PickLowestZAction.idToCallbackMap = new Map();
 gdjs.evtsExt__ObjectPickingTools__PickLowestZAction.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__ObjectPickingTools__PickLowestZAction.userFunc0x2887df8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__ObjectPickingTools__PickLowestZAction.userFunc0x10fb890 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 // Create an empty array to hold the objects with the lowest value
 let lowestValueObjects = [];
@@ -50,7 +50,7 @@ gdjs.evtsExt__ObjectPickingTools__PickLowestZAction.eventsList0 = function(runti
 {
 
 
-gdjs.evtsExt__ObjectPickingTools__PickLowestZAction.userFunc0x2887df8(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__ObjectPickingTools__PickLowestZAction.userFunc0x10fb890(runtimeScene, eventsFunctionContext);
 
 }
 
@@ -88,7 +88,9 @@ var eventsFunctionContext = {
         runtimeScene.createObject(objectsList.firstKey());
       if (object) {
         objectsList.get(objectsList.firstKey()).push(object);
-        eventsFunctionContext._objectArraysMap[objectName].push(object);
+        if (!(scopeInstanceContainer && scopeInstanceContainer.isObjectRegistered(objectName))) {
+          eventsFunctionContext._objectArraysMap[objectName].push(object);
+        }
       }
       return object;
     }

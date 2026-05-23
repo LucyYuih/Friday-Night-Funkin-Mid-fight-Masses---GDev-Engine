@@ -73,7 +73,7 @@ gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.LoadC
 gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.LoadCharacterContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.LoadCharacterContext.userFunc0x1dae578 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.LoadCharacterContext.userFunc0xea7d60 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const globalVars = runtimeScene.getGame().getVariables();
 const optOptions = globalVars.get("OptOptions");
@@ -114,7 +114,6 @@ const processData = (data) => {
     
     let richAnim = {};
     
-    // 🕵️ AUTO-DETECT: Descobre sozinho quem é o personagem
     let charSide = "";
     if (obj.getVariables().has("Side")) {
         charSide = obj.getVariables().get("Side").getAsString().toUpperCase().trim();
@@ -151,6 +150,11 @@ const processData = (data) => {
     obj._charPosX = parseFloat(pos[0]) || 0;
     obj._charPosY = parseFloat(pos[1]) || 0;
 
+    // 🎥 LEITURA DA CÂMERA DO JSON
+    let camPos = data.camera_position || [0, 0];
+    obj._camOffsetX = parseFloat(camPos[0]) || 0;
+    obj._camOffsetY = parseFloat(camPos[1]) || 0;
+
     data.animations.forEach(anim => {
         let key = anim.anim.toLowerCase().replace("sing", "");
         let gX = anim.offsets ? anim.offsets[0] : 0;
@@ -161,7 +165,7 @@ const processData = (data) => {
         
         richAnim[key] = framesArr.map(fr => {
             let p = fileMap[fr.file.toLowerCase()] || "";
-            if (p !== "") PIXI.Texture.from(p); // Mantém o cache que fizemos antes!
+            if (p !== "") PIXI.Texture.from(p); 
             return {
                 path: p,
                 tX: fr.frameX || 0,
@@ -171,10 +175,8 @@ const processData = (data) => {
         });
     });
 
-    // 🔪 O FATIADOR (Corrige o erro do conversor Python)
     if (richAnim["danceleft"] && richAnim["danceleft"].length > 15) {
         if (!richAnim["danceright"] || richAnim["danceright"].length === 0) {
-            // Separa exatamente ao meio (15 frames pra cada lado)
             richAnim["danceright"] = richAnim["danceleft"].slice(15, 30);
             richAnim["danceleft"] = richAnim["danceleft"].slice(0, 15);
         }
@@ -213,7 +215,7 @@ gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.LoadC
 {
 
 
-gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.LoadCharacterContext.userFunc0x1dae578(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.LoadCharacterContext.userFunc0xea7d60(runtimeScene, eventsFunctionContext);
 
 }
 
@@ -258,7 +260,9 @@ var eventsFunctionContext = {
         runtimeScene.createObject(objectsList.firstKey());
       if (object) {
         objectsList.get(objectsList.firstKey()).push(object);
-        eventsFunctionContext._objectArraysMap[objectName].push(object);
+        if (!(scopeInstanceContainer && scopeInstanceContainer.isObjectRegistered(objectName))) {
+          eventsFunctionContext._objectArraysMap[objectName].push(object);
+        }
       }
       return object;
     }
@@ -299,7 +303,7 @@ gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.PlayA
 gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.PlayAnimationContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.PlayAnimationContext.userFunc0x1dae578 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.PlayAnimationContext.userFunc0xea7d60 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const obj = eventsFunctionContext.getObjects("Object")[0];
 if (!obj.modAnimData) return;
@@ -332,7 +336,7 @@ gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.PlayA
 {
 
 
-gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.PlayAnimationContext.userFunc0x1dae578(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.PlayAnimationContext.userFunc0xea7d60(runtimeScene, eventsFunctionContext);
 
 }
 
@@ -377,7 +381,9 @@ var eventsFunctionContext = {
         runtimeScene.createObject(objectsList.firstKey());
       if (object) {
         objectsList.get(objectsList.firstKey()).push(object);
-        eventsFunctionContext._objectArraysMap[objectName].push(object);
+        if (!(scopeInstanceContainer && scopeInstanceContainer.isObjectRegistered(objectName))) {
+          eventsFunctionContext._objectArraysMap[objectName].push(object);
+        }
       }
       return object;
     }
@@ -417,7 +423,7 @@ gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.doSte
 gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.doStepPreEventsContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.doStepPreEventsContext.userFunc0x202c470 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.doStepPreEventsContext.userFunc0xe9a7d8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const obj = eventsFunctionContext.getObjects("Object")[0];
 if (!obj.modAnimData || obj._anchorX === undefined) return;
@@ -513,6 +519,49 @@ if (pixiTexture && pixiTexture.valid) {
         
         if (obj.getX() !== fX) obj.setX(fX);
         if (obj.getY() !== fY) obj.setY(fY);
+
+        // 🎥 MATEMÁTICA DE CÂMERA CORRIGIDA (PSYCH ENGINE)
+        if (curAnim === "idle" || curAnim === "danceleft" || curAnim === "danceright") {
+            
+            // Salva o tamanho do sprite base para a câmera não flutuar
+            if (!obj._camHitboxW) {
+                obj._camHitboxW = tW;
+                obj._camHitboxH = tH;
+            }
+
+            // O SEGREDO: Calcula o Midpoint baseado apenas na Âncora + Offset nativo do Char!
+            // Sem envolver o fX ou fY (que contêm os recortes de imagem do XML)
+            let midX = obj._anchorX + charPosX + (obj._camHitboxW / 2);
+            let midY = obj._anchorY + charPosY + (obj._camHitboxH / 2);
+            
+            let cOffsetX = obj._camOffsetX || 0;
+            let cOffsetY = obj._camOffsetY || 0;
+            
+            let charSide = "";
+            if (obj.getVariables().has("Side")) {
+                charSide = obj.getVariables().get("Side").getAsString().toUpperCase().trim();
+            }
+            if (charSide === "") {
+                let n = obj.getName().toLowerCase();
+                if (n.includes("gf") || n.includes("girlfriend")) charSide = "GF";
+                else if (n.includes("bf") || n.includes("boyfriend")) charSide = "BF";
+                else charSide = "DAD";
+            }
+
+            let sceneVars = runtimeScene.getVariables();
+
+            // Deslocamentos globais exatos do HaxeFlixel
+            if (charSide === "BF") {
+                sceneVars.get("BFX").setNumber(midX - 100 - cOffsetX);
+                sceneVars.get("BFY").setNumber(midY - 100 + cOffsetY);
+            } else if (charSide === "DAD" || charSide === "OPPONENT") {
+                sceneVars.get("OPPX").setNumber(midX + 150 + cOffsetX);
+                sceneVars.get("OPPY").setNumber(midY - 100 + cOffsetY);
+            } else if (charSide === "GF") {
+                sceneVars.get("GFX").setNumber(midX + cOffsetX);
+                sceneVars.get("GFY").setNumber(midY + cOffsetY);
+            }
+        }
     }
 }
 };
@@ -521,7 +570,7 @@ gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.doSte
 {
 
 
-gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.doStepPreEventsContext.userFunc0x202c470(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__FNF__FNF_Character_Animator.FNF_Character_Animator.prototype.doStepPreEventsContext.userFunc0xe9a7d8(runtimeScene, eventsFunctionContext);
 
 }
 
@@ -566,7 +615,9 @@ var eventsFunctionContext = {
         runtimeScene.createObject(objectsList.firstKey());
       if (object) {
         objectsList.get(objectsList.firstKey()).push(object);
-        eventsFunctionContext._objectArraysMap[objectName].push(object);
+        if (!(scopeInstanceContainer && scopeInstanceContainer.isObjectRegistered(objectName))) {
+          eventsFunctionContext._objectArraysMap[objectName].push(object);
+        }
       }
       return object;
     }

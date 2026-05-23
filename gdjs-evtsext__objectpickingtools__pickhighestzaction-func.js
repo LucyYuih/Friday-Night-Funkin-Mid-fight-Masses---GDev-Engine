@@ -11,7 +11,7 @@ gdjs.evtsExt__ObjectPickingTools__PickHighestZAction.GDObjectObjects1= [];
 gdjs.evtsExt__ObjectPickingTools__PickHighestZAction.GDObjectObjects2= [];
 
 
-gdjs.evtsExt__ObjectPickingTools__PickHighestZAction.userFunc0x13900d0 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__ObjectPickingTools__PickHighestZAction.userFunc0x10fb890 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 // Create an empty array to hold the objects with the highest value
 let highestValueObjects = [];
@@ -51,7 +51,7 @@ gdjs.evtsExt__ObjectPickingTools__PickHighestZAction.eventsList0 = function(runt
 {
 
 
-gdjs.evtsExt__ObjectPickingTools__PickHighestZAction.userFunc0x13900d0(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__ObjectPickingTools__PickHighestZAction.userFunc0x10fb890(runtimeScene, eventsFunctionContext);
 
 }
 
@@ -99,7 +99,9 @@ var eventsFunctionContext = {
         runtimeScene.createObject(objectsList.firstKey());
       if (object) {
         objectsList.get(objectsList.firstKey()).push(object);
-        eventsFunctionContext._objectArraysMap[objectName].push(object);
+        if (!(scopeInstanceContainer && scopeInstanceContainer.isObjectRegistered(objectName))) {
+          eventsFunctionContext._objectArraysMap[objectName].push(object);
+        }
       }
       return object;
     }

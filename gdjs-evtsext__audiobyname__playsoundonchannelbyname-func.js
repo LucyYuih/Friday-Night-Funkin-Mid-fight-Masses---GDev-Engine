@@ -9,7 +9,7 @@ gdjs.evtsExt__AudioByName__PlaySoundOnChannelByName = {};
 gdjs.evtsExt__AudioByName__PlaySoundOnChannelByName.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__AudioByName__PlaySoundOnChannelByName.userFunc0x29a4750 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__AudioByName__PlaySoundOnChannelByName.userFunc0x10e6440 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const soundManager = runtimeScene.getGame().getSoundManager();
 soundManager.playSoundOnChannel(
@@ -25,7 +25,7 @@ gdjs.evtsExt__AudioByName__PlaySoundOnChannelByName.eventsList0 = function(runti
 {
 
 
-gdjs.evtsExt__AudioByName__PlaySoundOnChannelByName.userFunc0x29a4750(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__AudioByName__PlaySoundOnChannelByName.userFunc0x10e6440(runtimeScene, eventsFunctionContext);
 
 }
 
@@ -61,7 +61,9 @@ var eventsFunctionContext = {
         runtimeScene.createObject(objectsList.firstKey());
       if (object) {
         objectsList.get(objectsList.firstKey()).push(object);
-        eventsFunctionContext._objectArraysMap[objectName].push(object);
+        if (!(scopeInstanceContainer && scopeInstanceContainer.isObjectRegistered(objectName))) {
+          eventsFunctionContext._objectArraysMap[objectName].push(object);
+        }
       }
       return object;
     }

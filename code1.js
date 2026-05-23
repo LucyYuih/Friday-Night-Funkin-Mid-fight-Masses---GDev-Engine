@@ -371,7 +371,7 @@ gdjs.InicioCode.GDLongNoteOppObjects5= [];
 gdjs.InicioCode.GDLongNoteOppObjects6= [];
 
 
-gdjs.InicioCode.userFunc0x271e680 = function GDJSInlineCode(runtimeScene) {
+gdjs.InicioCode.userFunc0x2c1fd10 = function GDJSInlineCode(runtimeScene) {
 "use strict";
 // Pega a variável de cena que vai guardar a nossa fila de JSONs
 const filesArray = runtimeScene.getVariables().get("WeekFilesList");
@@ -425,7 +425,7 @@ if (isConditionTrue_0) {
 {
 
 
-gdjs.InicioCode.userFunc0x271e680(runtimeScene);
+gdjs.InicioCode.userFunc0x2c1fd10(runtimeScene);
 
 }
 
@@ -525,7 +525,7 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.InicioCode.asyncCallback52835484 = function (runtimeScene, asyncObjectsList) {
+};gdjs.InicioCode.asyncCallback39187708 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.InicioCode.localVariables);
 {gdjs.evtsExt__JSONResourceLoader__LoadJSONToGlobal.func(runtimeScene, "assets\\weeks\\freeplayList.json", runtimeScene.getGame().getVariables().getFromIndex(58), null);
 }
@@ -541,7 +541,7 @@ asyncObjectsList.restoreLocalVariablesContainers(gdjs.InicioCode.localVariables)
 }
 gdjs.InicioCode.localVariables.length = 0;
 }
-gdjs.InicioCode.idToCallbackMap.set(52835484, gdjs.InicioCode.asyncCallback52835484);
+gdjs.InicioCode.idToCallbackMap.set(39187708, gdjs.InicioCode.asyncCallback39187708);
 gdjs.InicioCode.eventsList3 = function(runtimeScene) {
 
 {
@@ -551,7 +551,7 @@ gdjs.InicioCode.eventsList3 = function(runtimeScene) {
 {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.InicioCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.1), (runtimeScene) => (gdjs.InicioCode.asyncCallback52835484(runtimeScene, asyncObjectsList)), 52835484, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.1), (runtimeScene) => (gdjs.InicioCode.asyncCallback39187708(runtimeScene, asyncObjectsList)), 39187708, asyncObjectsList);
 }
 }
 
@@ -686,13 +686,13 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.InicioCode.asyncCallback52871436 = function (runtimeScene, asyncObjectsList) {
+};gdjs.InicioCode.asyncCallback39222916 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.InicioCode.localVariables);
 {gdjs.evtTools.runtimeScene.replaceScene(runtimeScene, runtimeScene.getScene().getVariables().getFromIndex(0).getAsString(), false);
 }
 gdjs.InicioCode.localVariables.length = 0;
 }
-gdjs.InicioCode.idToCallbackMap.set(52871436, gdjs.InicioCode.asyncCallback52871436);
+gdjs.InicioCode.idToCallbackMap.set(39222916, gdjs.InicioCode.asyncCallback39222916);
 gdjs.InicioCode.eventsList16 = function(runtimeScene) {
 
 {
@@ -702,7 +702,7 @@ gdjs.InicioCode.eventsList16 = function(runtimeScene) {
 {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.InicioCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.3), (runtimeScene) => (gdjs.InicioCode.asyncCallback52871436(runtimeScene, asyncObjectsList)), 52871436, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.3), (runtimeScene) => (gdjs.InicioCode.asyncCallback39222916(runtimeScene, asyncObjectsList)), 39222916, asyncObjectsList);
 }
 }
 
@@ -799,13 +799,13 @@ if (isConditionTrue_0) {
 }
 
 
-};gdjs.InicioCode.asyncCallback52875100 = function (runtimeScene, asyncObjectsList) {
+};gdjs.InicioCode.asyncCallback39226596 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.InicioCode.localVariables);
 {gdjs.evtTools.runtimeScene.replaceScene(runtimeScene, runtimeScene.getScene().getVariables().getFromIndex(0).getAsString(), false);
 }
 gdjs.InicioCode.localVariables.length = 0;
 }
-gdjs.InicioCode.idToCallbackMap.set(52875100, gdjs.InicioCode.asyncCallback52875100);
+gdjs.InicioCode.idToCallbackMap.set(39226596, gdjs.InicioCode.asyncCallback39226596);
 gdjs.InicioCode.eventsList20 = function(runtimeScene) {
 
 {
@@ -815,7 +815,7 @@ gdjs.InicioCode.eventsList20 = function(runtimeScene) {
 {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.InicioCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.3), (runtimeScene) => (gdjs.InicioCode.asyncCallback52875100(runtimeScene, asyncObjectsList)), 52875100, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.3), (runtimeScene) => (gdjs.InicioCode.asyncCallback39226596(runtimeScene, asyncObjectsList)), 39226596, asyncObjectsList);
 }
 }
 
@@ -837,13 +837,13 @@ gdjs.InicioCode.eventsList20(runtimeScene);} //End of subevents
 }
 
 
-};gdjs.InicioCode.asyncCallback52878564 = function (runtimeScene, asyncObjectsList) {
+};gdjs.InicioCode.asyncCallback39230060 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.InicioCode.localVariables);
 {runtimeScene.getScene().getVariables().getFromIndex(3).setBoolean(true);
 }
 gdjs.InicioCode.localVariables.length = 0;
 }
-gdjs.InicioCode.idToCallbackMap.set(52878564, gdjs.InicioCode.asyncCallback52878564);
+gdjs.InicioCode.idToCallbackMap.set(39230060, gdjs.InicioCode.asyncCallback39230060);
 gdjs.InicioCode.eventsList22 = function(runtimeScene) {
 
 {
@@ -853,14 +853,14 @@ gdjs.InicioCode.eventsList22 = function(runtimeScene) {
 {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.InicioCode.localVariables);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.5), (runtimeScene) => (gdjs.InicioCode.asyncCallback52878564(runtimeScene, asyncObjectsList)), 52878564, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(0.5), (runtimeScene) => (gdjs.InicioCode.asyncCallback39230060(runtimeScene, asyncObjectsList)), 39230060, asyncObjectsList);
 }
 }
 
 }
 
 
-};gdjs.InicioCode.asyncCallback52882284 = function (runtimeScene, asyncObjectsList) {
+};gdjs.InicioCode.asyncCallback39233780 = function (runtimeScene, asyncObjectsList) {
 asyncObjectsList.restoreLocalVariablesContainers(gdjs.InicioCode.localVariables);
 gdjs.copyArray(asyncObjectsList.getObjects("PointsText"), gdjs.InicioCode.GDPointsTextObjects2);
 
@@ -870,7 +870,7 @@ gdjs.copyArray(asyncObjectsList.getObjects("PointsText"), gdjs.InicioCode.GDPoin
 }
 gdjs.InicioCode.localVariables.length = 0;
 }
-gdjs.InicioCode.idToCallbackMap.set(52882284, gdjs.InicioCode.asyncCallback52882284);
+gdjs.InicioCode.idToCallbackMap.set(39233780, gdjs.InicioCode.asyncCallback39233780);
 gdjs.InicioCode.eventsList23 = function(runtimeScene) {
 
 {
@@ -881,7 +881,7 @@ gdjs.InicioCode.eventsList23 = function(runtimeScene) {
 const asyncObjectsList = new gdjs.LongLivedObjectsList();
 asyncObjectsList.backupLocalVariablesContainers(gdjs.InicioCode.localVariables);
 for (const obj of gdjs.InicioCode.GDPointsTextObjects1) asyncObjectsList.addObject("PointsText", obj);
-runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(3), (runtimeScene) => (gdjs.InicioCode.asyncCallback52882284(runtimeScene, asyncObjectsList)), 52882284, asyncObjectsList);
+runtimeScene.getAsyncTasksManager().addTask(gdjs.evtTools.runtimeScene.wait(3), (runtimeScene) => (gdjs.InicioCode.asyncCallback39233780(runtimeScene, asyncObjectsList)), 39233780, asyncObjectsList);
 }
 }
 
@@ -899,7 +899,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(52881068);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(39232564);
 }
 }
 if (isConditionTrue_0) {
@@ -935,7 +935,7 @@ for (var i = 0, k = 0, l = gdjs.InicioCode.GDPointsTextObjects1.length;i<l;++i) 
 gdjs.InicioCode.GDPointsTextObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(52882684);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(39234180);
 }
 }
 if (isConditionTrue_0) {
@@ -1045,7 +1045,7 @@ for (var i = 0, k = 0, l = gdjs.InicioCode.GDHardObjects2.length;i<l;++i) {
 gdjs.InicioCode.GDHardObjects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(52896396);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(39247892);
 }
 }
 }
@@ -1083,7 +1083,7 @@ for (var i = 0, k = 0, l = gdjs.InicioCode.GDAltObjects1.length;i<l;++i) {
 gdjs.InicioCode.GDAltObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(52897508);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(39249004);
 }
 }
 }
@@ -1197,7 +1197,7 @@ isConditionTrue_0 = false;
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(52828708);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(39187444);
 }
 }
 if (isConditionTrue_0) {
@@ -1358,7 +1358,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.isMouseButtonPressed(runtimeScene, "Left");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(52845540);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(39197164);
 }
 }
 if (isConditionTrue_0) {
@@ -1507,7 +1507,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.wasKeyJustPressed(runtimeScene, "Down");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(52843548);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(39203020);
 }
 }
 if (isConditionTrue_0) {
@@ -1526,7 +1526,7 @@ isConditionTrue_0 = false;
 isConditionTrue_0 = gdjs.evtTools.input.wasKeyJustPressed(runtimeScene, "Up");
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(52852676);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(39204388);
 }
 }
 if (isConditionTrue_0) {
@@ -1784,7 +1784,7 @@ for (var i = 0, k = 0, l = gdjs.InicioCode.GDFreeplaySongsTextObjects2.length;i<
 gdjs.InicioCode.GDFreeplaySongsTextObjects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(52866156);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(39220412);
 }
 }
 if (isConditionTrue_0) {
@@ -1822,7 +1822,7 @@ for (var i = 0, k = 0, l = gdjs.InicioCode.GDFreeplaySongsTextObjects2.length;i<
 gdjs.InicioCode.GDFreeplaySongsTextObjects2.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(52873332);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(39224468);
 }
 }
 }
@@ -1870,7 +1870,7 @@ if(isConditionTrue_1) {
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(52876316);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(39227812);
 }
 }
 if (isConditionTrue_0) {
@@ -1941,7 +1941,7 @@ if(isConditionTrue_1) {
 }
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(52880052);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(39231548);
 }
 }
 if (isConditionTrue_0) {
@@ -1984,7 +1984,7 @@ for (var i = 0, k = 0, l = gdjs.InicioCode.GDUpscrollTextObjects1.length;i<l;++i
 gdjs.InicioCode.GDUpscrollTextObjects1.length = k;
 if (isConditionTrue_0) {
 isConditionTrue_0 = false;
-{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(52898060);
+{isConditionTrue_0 = runtimeScene.getOnceTriggers().triggerOnce(39249556);
 }
 }
 if (isConditionTrue_0) {

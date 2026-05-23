@@ -73,7 +73,7 @@ gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.Loa
 gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.LoadStageContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.LoadStageContext.userFunc0x1dae578 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.LoadStageContext.userFunc0xea7d60 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const objList = eventsFunctionContext.getObjects("Object");
 if (objList.length === 0) return;
@@ -113,6 +113,10 @@ if (!jsonRes) return;
 
 const buildStage = (stageData) => {
     if (!stageData) return;
+
+    // 🔥 O ELO PERDIDO DA CÂMERA: Puxa o zoom do JSON e salva na global
+    const stageZoom = stageData.zoom !== undefined ? parseFloat(stageData.zoom) : 1.0;
+    globalVars.get("Stage_Zoom").setNumber(stageZoom);
     
     if (stageData.positions) {
         if (stageData.positions.boyfriend) {
@@ -191,7 +195,7 @@ gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.Loa
 {
 
 
-gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.LoadStageContext.userFunc0x1dae578(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.LoadStageContext.userFunc0xea7d60(runtimeScene, eventsFunctionContext);
 
 }
 
@@ -236,7 +240,9 @@ var eventsFunctionContext = {
         runtimeScene.createObject(objectsList.firstKey());
       if (object) {
         objectsList.get(objectsList.firstKey()).push(object);
-        eventsFunctionContext._objectArraysMap[objectName].push(object);
+        if (!(scopeInstanceContainer && scopeInstanceContainer.isObjectRegistered(objectName))) {
+          eventsFunctionContext._objectArraysMap[objectName].push(object);
+        }
       }
       return object;
     }
@@ -277,7 +283,7 @@ gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.doS
 gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.doStepPreEventsContext.GDObjectObjects1= [];
 
 
-gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.doStepPreEventsContext.userFunc0x28d4fa8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.doStepPreEventsContext.userFunc0xe90d08 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const obj = eventsFunctionContext.getObjects("Object")[0];
 if (!obj || obj._stageBaseX === undefined) return;
@@ -357,7 +363,7 @@ gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.doS
 {
 
 
-gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.doStepPreEventsContext.userFunc0x28d4fa8(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__FNF__FNF_Background_Animator.FNF_Background_Animator.prototype.doStepPreEventsContext.userFunc0xe90d08(runtimeScene, eventsFunctionContext);
 
 }
 
@@ -402,7 +408,9 @@ var eventsFunctionContext = {
         runtimeScene.createObject(objectsList.firstKey());
       if (object) {
         objectsList.get(objectsList.firstKey()).push(object);
-        eventsFunctionContext._objectArraysMap[objectName].push(object);
+        if (!(scopeInstanceContainer && scopeInstanceContainer.isObjectRegistered(objectName))) {
+          eventsFunctionContext._objectArraysMap[objectName].push(object);
+        }
       }
       return object;
     }

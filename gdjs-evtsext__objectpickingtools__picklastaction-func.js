@@ -10,7 +10,7 @@ gdjs.evtsExt__ObjectPickingTools__PickLastAction.idToCallbackMap = new Map();
 gdjs.evtsExt__ObjectPickingTools__PickLastAction.GDobjectObjects1= [];
 
 
-gdjs.evtsExt__ObjectPickingTools__PickLastAction.userFunc0x23e5718 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__ObjectPickingTools__PickLastAction.userFunc0x11158f8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const lists = eventsFunctionContext.getObjectsLists("object").items;
 
@@ -30,7 +30,7 @@ gdjs.evtsExt__ObjectPickingTools__PickLastAction.eventsList0 = function(runtimeS
 {
 
 
-gdjs.evtsExt__ObjectPickingTools__PickLastAction.userFunc0x23e5718(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__ObjectPickingTools__PickLastAction.userFunc0x11158f8(runtimeScene, eventsFunctionContext);
 
 }
 
@@ -68,7 +68,9 @@ var eventsFunctionContext = {
         runtimeScene.createObject(objectsList.firstKey());
       if (object) {
         objectsList.get(objectsList.firstKey()).push(object);
-        eventsFunctionContext._objectArraysMap[objectName].push(object);
+        if (!(scopeInstanceContainer && scopeInstanceContainer.isObjectRegistered(objectName))) {
+          eventsFunctionContext._objectArraysMap[objectName].push(object);
+        }
       }
       return object;
     }

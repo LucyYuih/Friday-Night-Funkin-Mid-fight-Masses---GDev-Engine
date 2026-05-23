@@ -9,7 +9,7 @@ gdjs.evtsExt__SpriteToggleSwitch__IsInGameEdition = {};
 gdjs.evtsExt__SpriteToggleSwitch__IsInGameEdition.idToCallbackMap = new Map();
 
 
-gdjs.evtsExt__SpriteToggleSwitch__IsInGameEdition.userFunc0x145c3b8 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__SpriteToggleSwitch__IsInGameEdition.userFunc0xcf5950 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 const game = runtimeScene.getGame();
 eventsFunctionContext.returnValue = game.isInGameEdition && game.isInGameEdition();
@@ -19,7 +19,7 @@ gdjs.evtsExt__SpriteToggleSwitch__IsInGameEdition.eventsList0 = function(runtime
 {
 
 
-gdjs.evtsExt__SpriteToggleSwitch__IsInGameEdition.userFunc0x145c3b8(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__SpriteToggleSwitch__IsInGameEdition.userFunc0xcf5950(runtimeScene, eventsFunctionContext);
 
 }
 
@@ -55,7 +55,9 @@ var eventsFunctionContext = {
         runtimeScene.createObject(objectsList.firstKey());
       if (object) {
         objectsList.get(objectsList.firstKey()).push(object);
-        eventsFunctionContext._objectArraysMap[objectName].push(object);
+        if (!(scopeInstanceContainer && scopeInstanceContainer.isObjectRegistered(objectName))) {
+          eventsFunctionContext._objectArraysMap[objectName].push(object);
+        }
       }
       return object;
     }

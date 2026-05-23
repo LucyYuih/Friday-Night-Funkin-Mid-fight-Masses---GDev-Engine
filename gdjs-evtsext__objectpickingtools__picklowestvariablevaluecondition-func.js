@@ -11,7 +11,7 @@ gdjs.evtsExt__ObjectPickingTools__PickLowestVariableValueCondition.GDObjectObjec
 gdjs.evtsExt__ObjectPickingTools__PickLowestVariableValueCondition.GDObjectObjects2= [];
 
 
-gdjs.evtsExt__ObjectPickingTools__PickLowestVariableValueCondition.userFunc0x2ca0140 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
+gdjs.evtsExt__ObjectPickingTools__PickLowestVariableValueCondition.userFunc0x10fb890 = function GDJSInlineCode(runtimeScene, eventsFunctionContext) {
 "use strict";
 // Create an empty array to hold the objects with the lowest variable value
 let lowestValueObjects = [];
@@ -54,7 +54,7 @@ gdjs.evtsExt__ObjectPickingTools__PickLowestVariableValueCondition.eventsList0 =
 {
 
 
-gdjs.evtsExt__ObjectPickingTools__PickLowestVariableValueCondition.userFunc0x2ca0140(runtimeScene, eventsFunctionContext);
+gdjs.evtsExt__ObjectPickingTools__PickLowestVariableValueCondition.userFunc0x10fb890(runtimeScene, eventsFunctionContext);
 
 }
 
@@ -103,7 +103,9 @@ var eventsFunctionContext = {
         runtimeScene.createObject(objectsList.firstKey());
       if (object) {
         objectsList.get(objectsList.firstKey()).push(object);
-        eventsFunctionContext._objectArraysMap[objectName].push(object);
+        if (!(scopeInstanceContainer && scopeInstanceContainer.isObjectRegistered(objectName))) {
+          eventsFunctionContext._objectArraysMap[objectName].push(object);
+        }
       }
       return object;
     }
